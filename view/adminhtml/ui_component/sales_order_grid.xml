@@ -1,17 +1,19 @@
 <?xml version="1.0"?>
 <listing xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd">
-    <massaction name="listing_massaction">
-        <action name="digitalsignature_generate_documents">
-            <settings>
-                <confirm>
-                    <message translate="true">Generate signature documents for the selected orders?</message>
-                    <title translate="true">Generate signature documents</title>
-                </confirm>
-                <url path="digitalsignature/order/massGenerateDocuments"/>
-                <type>digitalsignature_generate_documents</type>
-                <label translate="true">Generate signature documents</label>
-            </settings>
-        </action>
-    </massaction>
+    <listingToolbar name="listing_top">
+        <massaction name="listing_massaction">
+            <action name="digitalsignature_generate_documents">
+                <settings>
+                    <confirm>
+                        <message translate="true">Generate signature documents for the selected orders?</message>
+                        <title translate="true">Generate signature documents</title>
+                    </confirm>
+                    <url path="digitalsignature/order/massGenerateDocuments"/>
+                    <type>digitalsignature_generate_documents</type>
+                    <label translate="true">Generate signature documents</label>
+                </settings>
+            </action>
+        </massaction>
+    </listingToolbar>
 </listing>

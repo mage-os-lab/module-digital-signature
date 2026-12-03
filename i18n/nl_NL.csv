@@ -301,7 +301,7 @@ No legal validity — test/development only,Geen juridische geldigheid — allee
 No signature documents for this order.,Geen handtekeningdocumenten voor deze bestelling.
 "No signature tag found in the PDF. Add at least one tag to the document in the format {WSIGN#width,height#email-placeholder}.","Geen handtekeningtag gevonden in de pdf. Voeg minstens één tag toe aan het document in het formaat {WSIGN#breedte,hoogte#email-placeholder}."
 No signature tag found in the template PDF: unable to insert the signer's data.,Geen handtekeningtag gevonden in de sjabloon-pdf: kan gegevens van de ondertekenaar niet invoegen.
-No signature tag found in the template PDF: unable to insert the signer\'s data.,Geen handtekeningtag gevonden in de sjabloon-pdf: kan de gegevens van de ondertekenaar niet invoegen.
+No signature tag found in the template PDF: unable to insert the signer's data.,Geen handtekeningtag gevonden in de sjabloon-pdf: kan de gegevens van de ondertekenaar niet invoegen.
 No template selected.,Geen sjabloon geselecteerd.
 Note: The classification of the signature level is based on the specifications declared by the provider. The module does not guarantee legal adequacy or compliance for specific purposes.,Opmerking: De classificatie van het handtekeningniveau is gebaseerd op de specificaties die door de provider zijn verklaard. De module garandeert geen juridische geschiktheid of naleving voor specifieke doeleinden.
 Notifier email (optional),E-mail van de notifier (optioneel)
@@ -418,8 +418,8 @@ Signer email missing or invalid.,E-mail van de ondertekenaar ontbreekt of is ong
 Signer's phone number is invalid.,Telefoonnummer van de ondertekenaar is ongeldig.
 Signer's phone number missing: required by WsSign for OTP via SMS.,Telefoonnummer van de ondertekenaar ontbreekt: vereist door WsSign voor OTP via sms.
 Signer: %email,Ondertekenaar: %email
-Signer\'s phone number is invalid.,Telefoonnummer van de ondertekenaar is ongeldig.
-Signer\'s phone number missing: required by WsSign for OTP via SMS.,Telefoonnummer van de ondertekenaar ontbreekt: vereist door WsSign voor OTP via sms.
+Signer's phone number is invalid.,Telefoonnummer van de ondertekenaar is ongeldig.
+Signer's phone number missing: required by WsSign for OTP via SMS.,Telefoonnummer van de ondertekenaar ontbreekt: vereist door WsSign voor OTP via sms.
 Signing the contract is mandatory for the products in your cart.,Voor de producten in de winkelwagen is het ondertekenen van het contract verplicht.
 "Simple (SES), Advanced (AES), Qualified (QES) Electronic Signature","Eenvoudige (SES), geavanceerde (AES), gekwalificeerde (QES) elektronische handtekening"
 Size (bytes),Grootte (bytes)
@@ -553,7 +553,7 @@ WsSign: invalid document store.,WsSign: ongeldige store van het document.
 WsSign: platform URL not configured or not HTTPS.,WsSign: platform-URL niet geconfigureerd of geen HTTPS.
 "WsSign: request rejected during ""%1"" (HTTP %2).","WsSign: verzoek geweigerd tijdens ""%1"" (HTTP %2)."
 WsSign: status missing from the provider's response.,WsSign: status ontbreekt in het antwoord van de provider.
-WsSign: status missing from the provider\'s response.,WsSign: status ontbreekt in het antwoord van de provider.
+WsSign: status missing from the provider's response.,WsSign: status ontbreekt in het antwoord van de provider.
 "WsSign: temporary service error during ""%1"" (HTTP %2).","WsSign: tijdelijke servicefout tijdens ""%1"" (HTTP %2)."
 WsSign: the document has no started process.,WsSign: voor het document is geen proces gestart.
 WsSign: the downloaded content is not a valid PDF.,WsSign: de gedownloade inhoud is geen geldige pdf.

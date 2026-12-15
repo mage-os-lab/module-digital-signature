@@ -26,8 +26,8 @@ bin/magento setup:di:compile          # production mode only
 bin/magento setup:static-content:deploy  # production mode only
 ```
 
-Hyvä stores also need the frontend satellite module `mage-os/module-digital-signature-hyva`
-(it only replaces the storefront templates; the backend is shared).
+Hyvä stores also need the frontend satellite module `mage-os/module-digital-signature-hyva`,
+which is not published yet (it only replaces the storefront templates; the backend is shared).
 
 ## 2. Run the consumers
 

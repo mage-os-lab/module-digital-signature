@@ -301,7 +301,7 @@ No legal validity — test/development only,Sin validez legal — solo test/desa
 No signature documents for this order.,No hay documentos de firma para este pedido.
 "No signature tag found in the PDF. Add at least one tag to the document in the format {WSIGN#width,height#email-placeholder}.","No se ha encontrado ninguna etiqueta de firma en el PDF. Añade al documento al menos una etiqueta con el formato {WSIGN#ancho,alto#email-placeholder}."
 No signature tag found in the template PDF: unable to insert the signer's data.,No se encontró ninguna etiqueta de firma en el PDF de la plantilla: no es posible insertar los datos del firmante.
-No signature tag found in the template PDF: unable to insert the signer\'s data.,No se ha encontrado ninguna etiqueta de firma en el PDF de la plantilla: no se pueden insertar los datos del firmante.
+No signature tag found in the template PDF: unable to insert the signer's data.,No se ha encontrado ninguna etiqueta de firma en el PDF de la plantilla: no se pueden insertar los datos del firmante.
 No template selected.,Ninguna plantilla seleccionada.
 Note: The classification of the signature level is based on the specifications declared by the provider. The module does not guarantee legal adequacy or compliance for specific purposes.,Nota: La clasificación del nivel de firma se basa en las especificaciones declaradas por el proveedor. El módulo no garantiza la adecuación legal o la conformidad para fines específicos.
 Notifier email (optional),Email del notificador (opcional)
@@ -418,8 +418,8 @@ Signer email missing or invalid.,Email del firmante ausente o no válido.
 Signer's phone number is invalid.,El número de teléfono del firmante no es válido.
 Signer's phone number missing: required by WsSign for OTP via SMS.,Falta el teléfono del firmante: requerido por WsSign para el OTP por SMS.
 Signer: %email,Firmante: %email
-Signer\'s phone number is invalid.,El teléfono del firmante no es válido.
-Signer\'s phone number missing: required by WsSign for OTP via SMS.,Falta el número de teléfono del firmante: requerido por WsSign para OTP mediante SMS.
+Signer's phone number is invalid.,El teléfono del firmante no es válido.
+Signer's phone number missing: required by WsSign for OTP via SMS.,Falta el número de teléfono del firmante: requerido por WsSign para OTP mediante SMS.
 Signing the contract is mandatory for the products in your cart.,"Para los productos del carrito, la firma del contrato es obligatoria."
 "Simple (SES), Advanced (AES), Qualified (QES) Electronic Signature","Firma electrónica simple (SES), avanzada (AES), cualificada (QES)"
 Size (bytes),Tamaño (bytes)
@@ -553,7 +553,7 @@ WsSign: invalid document store.,WsSign: store del documento no válido.
 WsSign: platform URL not configured or not HTTPS.,WsSign: URL de la plataforma no configurada o no es HTTPS.
 "WsSign: request rejected during ""%1"" (HTTP %2).",WsSign: solicitud rechazada durante «%1» (HTTP %2).
 WsSign: status missing from the provider's response.,WsSign: falta el estado en la respuesta del proveedor.
-WsSign: status missing from the provider\'s response.,WsSign: falta el estado en la respuesta del proveedor.
+WsSign: status missing from the provider's response.,WsSign: falta el estado en la respuesta del proveedor.
 "WsSign: temporary service error during ""%1"" (HTTP %2).",WsSign: error temporal del servicio durante «%1» (HTTP %2).
 WsSign: the document has no started process.,WsSign: el documento no tiene un proceso iniciado.
 WsSign: the downloaded content is not a valid PDF.,WsSign: el contenido descargado no es un PDF válido.

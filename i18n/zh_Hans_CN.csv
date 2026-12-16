@@ -301,7 +301,7 @@ No legal validity — test/development only,无法律效力 — 仅限测试/开
 No signature documents for this order.,此订单没有签名文档。
 "No signature tag found in the PDF. Add at least one tag to the document in the format {WSIGN#width,height#email-placeholder}.","在 PDF 中未找到签名标签。请在文档中至少添加一个格式为 {WSIGN#宽度,高度#email-placeholder} 的标签。"
 No signature tag found in the template PDF: unable to insert the signer's data.,在模板 PDF 中未找到签名标签：无法插入签署人数据。
-No signature tag found in the template PDF: unable to insert the signer\'s data.,在模板 PDF 中未找到签名标签：无法插入签署人的数据。
+No signature tag found in the template PDF: unable to insert the signer's data.,在模板 PDF 中未找到签名标签：无法插入签署人的数据。
 No template selected.,未选择模板。
 Note: The classification of the signature level is based on the specifications declared by the provider. The module does not guarantee legal adequacy or compliance for specific purposes.,注：签名级别的分类基于服务商声明的技术规范。本模块不保证特定用途的法律适用性或合规性。
 Notifier email (optional),通知邮箱（可选）
@@ -418,8 +418,8 @@ Signer email missing or invalid.,签署人邮箱缺失或无效。
 Signer's phone number is invalid.,签署人电话号码无效。
 Signer's phone number missing: required by WsSign for OTP via SMS.,缺少签署人电话号码：WsSign 的短信 OTP 需要此信息。
 Signer: %email,签署人：%email
-Signer\'s phone number is invalid.,签署人电话号码无效。
-Signer\'s phone number missing: required by WsSign for OTP via SMS.,缺少签署人电话号码：WsSign 的短信 OTP 需要此信息。
+Signer's phone number is invalid.,签署人电话号码无效。
+Signer's phone number missing: required by WsSign for OTP via SMS.,缺少签署人电话号码：WsSign 的短信 OTP 需要此信息。
 Signing the contract is mandatory for the products in your cart.,购物车中的商品必须签署合同。
 "Simple (SES), Advanced (AES), Qualified (QES) Electronic Signature",简易 (SES)、高级 (AES)、合规 (QES) 电子签名
 Size (bytes),大小（字节）
@@ -553,7 +553,7 @@ WsSign: invalid document store.,WsSign：文档所属店铺无效。
 WsSign: platform URL not configured or not HTTPS.,WsSign：平台 URL 未配置或非 HTTPS。
 "WsSign: request rejected during ""%1"" (HTTP %2).",WsSign：在“%1”期间请求被拒绝（HTTP %2）。
 WsSign: status missing from the provider's response.,WsSign：提供商响应中缺少状态信息。
-WsSign: status missing from the provider\'s response.,WsSign：提供商响应中缺少状态信息。
+WsSign: status missing from the provider's response.,WsSign：提供商响应中缺少状态信息。
 "WsSign: temporary service error during ""%1"" (HTTP %2).",WsSign：在“%1”期间发生临时服务错误（HTTP %2）。
 WsSign: the document has no started process.,WsSign：该文档尚未启动流程。
 WsSign: the downloaded content is not a valid PDF.,WsSign：下载的内容不是有效的 PDF。

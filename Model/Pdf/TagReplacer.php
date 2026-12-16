@@ -126,6 +126,7 @@ class TagReplacer
         $originalPdf = $pdf;
 
         $modifiedObjects = [];
+        $hasSignatureTag = false;
         foreach ($this->streamObjectScanner->scan($pdf) as $object) {
             $hasWsign = (bool)preg_match(self::TAG_REGEX, $object['content']);
             $hasField = (bool)preg_match(self::FIELD_REGEX, $object['content']);
@@ -136,6 +137,7 @@ class TagReplacer
 
             $newContent = $object['content'];
             if ($hasWsign) {
+                $hasSignatureTag = true;
                 $newContent = preg_replace_callback(self::TAG_REGEX, $replacer, $newContent);
                 // The configured color must be applied ONLY during the actual
                 // generation of the document for an order (context not null):
@@ -158,6 +160,10 @@ class TagReplacer
                     $actualContext = $context ?? $this->previewOrderContext->getContext();
                     $provider = $this->mergeFieldPool->get($code);
                     $resolved = $provider->resolve($actualContext);
+                    // Text in a content stream is written with single-byte
+                    // simple fonts (typically /WinAnsiEncoding): UTF-8 bytes
+                    // would render as mojibake (e.g. "€" as "â‚¬").
+                    $resolved = mb_convert_encoding($resolved, 'Windows-1252', 'UTF-8');
                     return addcslashes($resolved, "\\()");
                 };
                 $newContent = preg_replace_callback(self::FIELD_REGEX, $fieldReplacer, $newContent);
@@ -170,7 +176,10 @@ class TagReplacer
             // Blank out the bytes of the original object while preserving its length
             $pdf = substr_replace($pdf, str_repeat(' ', $object['length']), $object['offset'], $object['length']);
         }
-        if (!$modifiedObjects) {
+        // Merge fields alone are not enough: without a {WSIGN} tag the
+        // provider has no signature box to place, so the template must be
+        // rejected (and the upload must open the signature position editor).
+        if (!$hasSignatureTag) {
             throw new \MageOS\DigitalSignature\Exception\NoSignatureTagException(
                 __('No signature tag found in the template PDF: unable to insert the signer\'s data.')
             );

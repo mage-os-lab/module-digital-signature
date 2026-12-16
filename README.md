@@ -14,9 +14,9 @@ customizable PDF template and hands it off to an external digital signature prov
 expiry. Customers can opt in to the signature from the cart, minicart and checkout; admins
 manage templates, documents and providers from a dedicated backend panel.
 
-The core module (`src/`) works with the **Luma** theme. For **Hyvä** (Tailwind/Alpine) stores,
-the `src-hyva/` satellite module is available: it only replaces the frontend templates and
-reuses the same backend.
+The module works with the **Luma** theme. A satellite module for **Hyvä** (Tailwind/Alpine)
+stores is planned but not published yet: it will only replace the frontend templates and reuse
+the same backend.
 
 ## Development process
 
@@ -65,7 +65,7 @@ remains with the human maintainer.
   document generation and status refresh, with a reconciliation cron.
 - Email notifications to the customer (document ready/signed/expired-rejected) and to the admin
   on final error, with configurable templates.
-- Signature opt-in in cart, minicart and checkout, for both Luma and Hyvä themes, with ARIA
+- Signature opt-in in cart, minicart and checkout, for the Luma theme, with ARIA
   support for accessibility.
 - Retention/cleanup cron for documents and a dedicated production-mode gate (GDPR compliance).
 - eIDAS audit trail (opt-in, explicit merchant choice required): SHA-256 hashes of the document
@@ -83,21 +83,13 @@ remains with the human maintainer.
     composer config repositories.mage-os-digital-signature vcs https://github.com/mage-os-lab/module-digital-signature
     composer require mage-os/module-digital-signature:^0.6
     ```
-2. If your store uses the **Hyvä** theme, also install the frontend satellite:
-    ```
-    composer require mage-os/module-digital-signature-hyva
-    ```
-   Note: `hyva-themes/magento2-theme-module` requires a valid Hyvä license and access to their
-   private Composer repository, which is not bundled with this package.
-
-   **Not published yet**: the `mage-os/module-digital-signature-hyva` repository/package does
-   not exist online yet. It will be requested and published once the core module above is
-   released; until then the Hyvä satellite only lives as the `src-hyva/` folder in this
-   monorepo.
-3. Enable the modules:
+2. Enable the module:
     ```
     bin/magento setup:upgrade
     ```
+
+**Hyvä stores**: the frontend satellite `mage-os/module-digital-signature-hyva` is not published
+yet, so the storefront templates are currently available for Luma only.
 
 ## Compatibility
 

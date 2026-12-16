@@ -46,6 +46,9 @@ class QuotaStartDateTest extends TestCase
         ];
     }
 
+    /**
+     * @dataProvider invalidDateProvider
+     */
     #[DataProvider('invalidDateProvider')]
     public function testRejectsAnythingButAValidIsoDate(string $value): void
     {

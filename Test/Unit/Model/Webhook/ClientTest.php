@@ -52,6 +52,9 @@ class ClientTest extends TestCase
         self::assertTrue($result->isRetryable());
     }
 
+    /**
+     * @dataProvider permanentStatusProvider
+     */
     #[DataProvider('permanentStatusProvider')]
     public function testDeliverMarksClientErrorsAsPermanent(int $status): void
     {
@@ -75,6 +78,9 @@ class ClientTest extends TestCase
         ];
     }
 
+    /**
+     * @dataProvider retryableStatusProvider
+     */
     #[DataProvider('retryableStatusProvider')]
     public function testDeliverKeepsThrottlingStatusesRetryable(int $status): void
     {

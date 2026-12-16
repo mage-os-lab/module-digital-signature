@@ -27,6 +27,9 @@ class DocumentOutputExclusionTest extends TestCase
         ];
     }
 
+    /**
+     * @dataProvider areaProvider
+     */
     #[DataProvider('areaProvider')]
     public function testInternalGettersAreExcludedForBothTypeSpellings(string $area): void
     {

@@ -30,6 +30,9 @@ class DossierExportControllersTest extends TestCase
         ];
     }
 
+    /**
+     * @dataProvider controllers
+     */
     #[DataProvider('controllers')]
     public function testUsesTheDossierExportAclAndTheRightHttpMethod(string $controller, string $httpInterface): void
     {

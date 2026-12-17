@@ -1,0 +1,1933 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\ApiConsumer\\Edit\\BackButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/ApiConsumer/Edit/BackButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\ApiConsumer\\Edit\\DeleteButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/ApiConsumer/Edit/DeleteButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\ApiConsumer\\Edit\\SaveButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/ApiConsumer/Edit/SaveButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\ConfigurationWarning\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/ConfigurationWarning.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Document\\StatsPanel\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Document/StatsPanel.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Document\\StatsPanel\:\:getPeriodOptions\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Document/StatsPanel.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Form\\Field\\InternalStatusColumn\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Form/Field/InternalStatusColumn.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:getId\(\)\.$#'
+			identifier: method.notFound
+			count: 3
+			path: Block/Adminhtml/Order/View/Documents.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:getItemById\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Block/Adminhtml/Order/View/Documents.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Order\\View\\Documents\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Order/View/Documents.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Order\\View\\Documents\:\:getDocuments\(\) should return array\<MageOS\\DigitalSignature\\Api\\Data\\DocumentInterface\> but returns array\<Magento\\Framework\\DataObject\>\.$#'
+			identifier: return.type
+			count: 1
+			path: Block/Adminhtml/Order/View/Documents.php
+
+		-
+			message: '#^Parameter \#2 \$condition of method Magento\\Framework\\Data\\Collection\\AbstractDb\:\:addFieldToFilter\(\) expects array\|string\|null, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Block/Adminhtml/Order/View/Documents.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\System\\Config\\ProviderInfo\\Docusign\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/System/Config/ProviderInfo/Docusign.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\System\\Config\\ProviderInfo\\WsSign\:\:getLinks\(\) should return array\<int, array\{label\: string, url\: string\}\> but returns array\{array\{label\: string, note\: ''docs/wssign\-api\.md''\}\}\.$#'
+			identifier: return.type
+			count: 1
+			path: Block/Adminhtml/System/Config/ProviderInfo/WsSign.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\AssignProducts\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Template/AssignProducts.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\AssignProducts\:\:getProductsJson\(\) should return string but returns bool\|string\.$#'
+			identifier: return.type
+			count: 1
+			path: Block/Adminhtml/Template/AssignProducts.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\AssignProducts\:\:getProductsJsonForScript\(\) should return string but returns string\|false\.$#'
+			identifier: return.type
+			count: 1
+			path: Block/Adminhtml/Template/AssignProducts.php
+
+		-
+			message: '#^Parameter \#1 \$data of method Magento\\Framework\\Serialize\\Serializer\\Json\:\:serialize\(\) expects array\|bool\|float\|int\|string\|null, array\<int, int\>\|stdClass given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Block/Adminhtml/Template/AssignProducts.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\Edit\\BackButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Template/Edit/BackButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\Edit\\DeleteButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Template/Edit/DeleteButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\Edit\\PreviewButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Template/Edit/PreviewButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\Edit\\SaveButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Template/Edit/SaveButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\PdfJsConfig\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Template/PdfJsConfig.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\Template\\Tab\\Product\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/Template/Tab/Product.php
+
+		-
+			message: '#^Parameter \#1 \$filter of method Magento\\Backend\\Block\\Widget\\Grid\:\:setDefaultFilter\(\) expects string, array\<string, int\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Block/Adminhtml/Template/Tab/Product.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\WebhookSubscription\\Edit\\BackButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/WebhookSubscription/Edit/BackButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\WebhookSubscription\\Edit\\DeleteButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/WebhookSubscription/Edit/DeleteButton.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Adminhtml\\WebhookSubscription\\Edit\\SaveButton\:\:getButtonData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Adminhtml/WebhookSubscription/Edit/SaveButton.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:getId\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Block/Order/SignedDocuments.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:getItemById\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Block/Order/SignedDocuments.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Order\\SignedDocuments\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Block/Order/SignedDocuments.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Block\\Order\\SignedDocuments\:\:getSignedDocuments\(\) should return array\<MageOS\\DigitalSignature\\Api\\Data\\DocumentInterface\> but returns array\<Magento\\Framework\\DataObject\>\.$#'
+			identifier: return.type
+			count: 1
+			path: Block/Order/SignedDocuments.php
+
+		-
+			message: '#^Parameter \#2 \$condition of method Magento\\Framework\\Data\\Collection\\AbstractDb\:\:addFieldToFilter\(\) expects array\|string\|null, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Block/Order/SignedDocuments.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/ApiConsumer/Edit.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/ApiConsumer/Index.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/Document/Index.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/DossierExport/Index.php
+
+		-
+			message: '#^Parameter \#1 \$order of method MageOS\\DigitalSignature\\Model\\Service\\DocumentManager\:\:generateManual\(\) expects Magento\\Sales\\Api\\Data\\OrderInterface, Magento\\Framework\\DataObject given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/Order/MassGenerateDocuments.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/Template/Edit.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/Template/Index.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Pdf\\SignatureTagInjector\:\:injectAt\(\) invoked with 7 parameters, 6 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: Controller/Adminhtml/Template/InjectTag.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Controller\\Adminhtml\\Template\\Save\:\:saveAssignedProducts\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Controller/Adminhtml/Template/Save.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Controller\\Adminhtml\\Template\\Save\:\:savePdfFile\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Controller/Adminhtml/Template/Save.php
+
+		-
+			message: '#^Parameter \#2 \$productIds of method MageOS\\DigitalSignature\\Model\\ResourceModel\\Template\:\:saveAssignedProductIds\(\) expects array\<int\>, list\<int\|string\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/Template/Save.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/WebhookSubscription/Edit.php
+
+		-
+			message: '#^Parameter \#1 \$prefix of method Magento\\Framework\\View\\Page\\Title\:\:prepend\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Controller/Adminhtml/WebhookSubscription/Index.php
+
+		-
+			message: '#^Parameter \#1 \$title of method Magento\\AdminNotification\\Model\\Inbox\:\:addNotice\(\) expects string, Magento\\Framework\\Phrase given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Cron/QuotaCheck.php
+
+		-
+			message: '#^Parameter \#2 \$condition of method Magento\\Framework\\Data\\Collection\\AbstractDb\:\:addFieldToFilter\(\) expects array\|string\|null, int given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Cron/Reconcile.php
+
+		-
+			message: '#^Parameter \#2 \$condition of method Magento\\Framework\\Data\\Collection\\AbstractDb\:\:addFieldToFilter\(\) expects array\|string\|null, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Cron/SignatureReminder.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\ApiConsumer\\DataProvider\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/ApiConsumer/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\ApiConsumer\\DataProvider\:\:__construct\(\) has parameter \$meta with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/ApiConsumer/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\ApiConsumer\\DataProvider\:\:getData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/ApiConsumer/DataProvider.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Model\\ApiConsumer\\DataProvider\:\:\$loadedData type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/ApiConsumer/DataProvider.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:delete\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\ApiConsumerInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/ApiConsumerRepository.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:save\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\ApiConsumerInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/ApiConsumerRepository.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:save\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\AuditTrailInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/AuditTrailRepository.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Config\\Source\\DossierExportStatus\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Config/Source/DossierExportStatus.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Config\\Source\\ExceededBehavior\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Config/Source/ExceededBehavior.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Config\\Source\\PdfJsSource\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Config/Source/PdfJsSource.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Config\\Source\\Provider\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Config/Source/Provider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Config\\Source\\QuotaType\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Config/Source/QuotaType.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Config\\Source\\TagColor\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Config/Source/TagColor.php
+
+		-
+			message: '#^Parameter \#2 \$noneAllowed of class Magento\\Csp\\Model\\Policy\\FetchPolicy constructor expects bool, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/Csp/PdfJsPolicyCollector.php
+
+		-
+			message: '#^Parameter \#3 \$hostSources of class Magento\\Csp\\Model\\Policy\\FetchPolicy constructor expects array\<string\>, true given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/Csp/PdfJsPolicyCollector.php
+
+		-
+			message: '#^Parameter \#4 \$schemeSources of class Magento\\Csp\\Model\\Policy\\FetchPolicy constructor expects array\<string\>, true given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/Csp/PdfJsPolicyCollector.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Model\\Document\\Stats\\Aggregator\:\:\$collectionFactory is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: Model/Document/Stats/Aggregator.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Document\\Stats\\PeriodSource\:\:getOptions\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Document/Stats/PeriodSource.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Document\\Status\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Document/Status.php
+
+		-
+			message: '#^Parameter \#1 \$items of method MageOS\\DigitalSignature\\Api\\Data\\DocumentSearchResultsInterface\:\:setItems\(\) expects array\<MageOS\\DigitalSignature\\Api\\Data\\DocumentInterface\>, array\<Magento\\Framework\\DataObject\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/DocumentRepository.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:save\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\DocumentInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/DocumentRepository.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Dossier\\DossierExportStateMachine\:\:transition\(\) has parameter \$bind with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Dossier/DossierExportStateMachine.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Dossier\\DossierExportStateMachine\:\:transition\(\) has parameter \$extraWhere with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Dossier/DossierExportStateMachine.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:delete\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\DossierExportInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/DossierExportRepository.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:save\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\DossierExportInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/DossierExportRepository.php
+
+		-
+			message: '#^Parameter \#1 \$date of method Magento\\Framework\\Stdlib\\DateTime\\TimezoneInterface\:\:formatDateTime\(\) expects DateTimeInterface\|string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/MergeField/InvoiceDate.php
+
+		-
+			message: '#^Parameter \#1 \$date of method Magento\\Framework\\Stdlib\\DateTime\\TimezoneInterface\:\:formatDateTime\(\) expects DateTimeInterface\|string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/MergeField/OrderDate.php
+
+		-
+			message: '#^Instanceof between MageOS\\DigitalSignature\\Api\\MergeFieldProviderInterface and MageOS\\DigitalSignature\\Api\\MergeFieldProviderInterface will always evaluate to true\.$#'
+			identifier: instanceof.alwaysTrue
+			count: 1
+			path: Model/MergeField/Pool.php
+
+		-
+			message: '#^Return type \(Magento\\Framework\\Phrase\) of method MageOS\\DigitalSignature\\Model\\Notification\\AuditTrailComplianceMessage\:\:getText\(\) should be compatible with return type \(string\) of method Magento\\Framework\\Notification\\MessageInterface\:\:getText\(\)$#'
+			identifier: method.childReturnType
+			count: 1
+			path: Model/Notification/AuditTrailComplianceMessage.php
+
+		-
+			message: '#^Parameter \#1 \$string of function strlen expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Pdf/IncrementalUpdateWriter.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Pdf\\SignatureStamp\:\:addContentToPage\(\) should return string but returns string\|null\.$#'
+			identifier: return.type
+			count: 2
+			path: Model/Pdf/SignatureStamp.php
+
+		-
+			message: '#^Offset 0 might not exist on array\{\}\|array\{array\{non\-falsy\-string, int\<\-1, max\>\}\}\.$#'
+			identifier: offsetAccess.notFound
+			count: 2
+			path: Model/Pdf/SignatureStamp.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Pdf\\SignatureTagInjector\:\:addContentToPage\(\) should return string but returns string\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/Pdf/SignatureTagInjector.php
+
+		-
+			message: '#^Parameter \#1 \$haystack of function str_contains expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Pdf/TagReplacer.php
+
+		-
+			message: '#^Parameter \#2 \$content of method MageOS\\DigitalSignature\\Model\\Pdf\\IncrementalUpdateWriter\:\:buildStreamObject\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Pdf/TagReplacer.php
+
+		-
+			message: '#^Parameter \#3 \$length of function substr expects int\|null, int\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Pdf/TagReplacer.php
+
+		-
+			message: '#^Parameter \#3 \$subject of function preg_replace expects array\<float\|int\|string\>\|string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Pdf/TagReplacer.php
+
+		-
+			message: '#^Parameter \#3 \$subject of function preg_replace_callback expects array\<float\|int\|string\>\|string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Pdf/TagReplacer.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Model\\Pdf\\TagReplacer\:\:\$xrefResolver is never read, only written\.$#'
+			identifier: property.onlyWritten
+			count: 1
+			path: Model/Pdf/TagReplacer.php
+
+		-
+			message: '#^Parameter \#1 \$array of function array_filter expects array, list\<string\>\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Pdf/Xref/DictFields.php
+
+		-
+			message: '#^Negated boolean expression is always false\.$#'
+			identifier: booleanNot.alwaysFalse
+			count: 1
+			path: Model/Pdf/Xref/StartxrefLocator.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\PdfUploader\:\:__construct\(\) has parameter \$allowedExtensions with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/PdfUploader.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\PdfUploader\:\:__construct\(\) has parameter \$allowedMimeTypes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/PdfUploader.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:cancelAgreement\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:createAgreement\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:downloadCombinedDocument\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:getAgreementStatus\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:getAuditTrail\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign.php
+
+		-
+			message: '#^Parameter \#2 \$rawResponse of class MageOS\\DigitalSignature\\Model\\Provider\\Result\\StartResult constructor expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign.php
+
+		-
+			message: '#^Parameter \#2 \$rawResponse of class MageOS\\DigitalSignature\\Model\\Provider\\Result\\StatusResult constructor expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:createAgreement\(\) has parameter \$agreementData with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:createAgreement\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:decodeJson\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:execute\(\) has parameter \$allowedErrorCodes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:getAgreementStatus\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:getSession\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:refreshAccessToken\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:uploadTransientDocument\(\) has parameter \$session with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$body of method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:decodeJson\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 4
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$data of method Magento\\Framework\\App\\CacheInterface\:\:save\(\) expects string, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$name of method Magento\\Framework\\HTTP\\Client\\Curl\:\:setOption\(\) expects string, int given\.$#'
+			identifier: argument.type
+			count: 7
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Parameter \#4 \$payload of method MageOS\\DigitalSignature\\Model\\Provider\\AdobeSign\\Client\:\:execute\(\) expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/Provider/AdobeSign/Client.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderAddressInterface\:\:getName\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:getCustomerName\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\:\:getStoreBaseUrl\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:createEnvelope\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:downloadDocument\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:getCertificate\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:getEnvelopeStatus\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:voidEnvelope\(\) expects int, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#2 \$rawResponse of class MageOS\\DigitalSignature\\Model\\Provider\\Result\\StartResult constructor expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Parameter \#2 \$rawResponse of class MageOS\\DigitalSignature\\Model\\Provider\\Result\\StatusResult constructor expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:authenticateJwt\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:createEnvelope\(\) has parameter \$envelopeData with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:createEnvelope\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:decodeJson\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:execute\(\) has parameter \$allowedErrorCodes with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:getEnvelopeStatus\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:getSession\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$body of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:decodeJson\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 4
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$data of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:base64UrlEncode\(\) expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$data of method Magento\\Framework\\App\\CacheInterface\:\:save\(\) expects string, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$name of method Magento\\Framework\\HTTP\\Client\\Curl\:\:setOption\(\) expects string, int given\.$#'
+			identifier: argument.type
+			count: 8
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Parameter \#4 \$payload of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\\Client\:\:execute\(\) expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/Provider/Docusign/Client.php
+
+		-
+			message: '#^Instanceof between MageOS\\DigitalSignature\\Api\\SignProviderInterface and MageOS\\DigitalSignature\\Api\\SignProviderInterface will always evaluate to true\.$#'
+			identifier: instanceof.alwaysTrue
+			count: 1
+			path: Model/Provider/Pool.php
+
+		-
+			message: '#^Call to function is_array\(\) with array\<string, string\> will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: Model/Provider/ProviderConfig.php
+
+		-
+			message: '#^Parameter \#2 \$rawResponse of class MageOS\\DigitalSignature\\Model\\Provider\\Result\\StartResult constructor expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/WsSign.php
+
+		-
+			message: '#^Parameter \#2 \$rawResponse of class MageOS\\DigitalSignature\\Model\\Provider\\Result\\StatusResult constructor expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/WsSign.php
+
+		-
+			message: '#^Parameter \#2 \$timestamp of function date expects int\|null, int\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/WsSign.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Provider\\WsSign\\Client\:\:downloadDocument\(\) should return string but returns string\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/Provider/WsSign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$body of method MageOS\\DigitalSignature\\Model\\Provider\\WsSign\\Client\:\:decodeJson\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 3
+			path: Model/Provider/WsSign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$haystack of function str_starts_with expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Provider/WsSign/Client.php
+
+		-
+			message: '#^Parameter \#1 \$name of method Magento\\Framework\\HTTP\\Client\\Curl\:\:setOption\(\) expects string, int given\.$#'
+			identifier: argument.type
+			count: 6
+			path: Model/Provider/WsSign/Client.php
+
+		-
+			message: '#^Parameter \#4 \$payload of method MageOS\\DigitalSignature\\Model\\Provider\\WsSign\\Client\:\:execute\(\) expects string\|null, bool\|string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Model/Provider/WsSign/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Queue\\Consumer\\ProcessConsumer\:\:fail\(\) has parameter \$document with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: Model/Queue/Consumer/ProcessConsumer.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Queue\\Consumer\\ProcessConsumer\:\:handleRetryable\(\) has parameter \$document with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: Model/Queue/Consumer/ProcessConsumer.php
+
+		-
+			message: '#^Parameter \#2 \$condition of method Magento\\Framework\\Data\\Collection\\AbstractDb\:\:addFieldToFilter\(\) expects array\|string\|null, int given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Quota/Calculator.php
+
+		-
+			message: '#^Parameter \#2 \$timestamp of function date expects int\|null, int\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Quota/Calculator.php
+
+		-
+			message: '#^Cannot call method delete\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/ApiConsumer.php
+
+		-
+			message: '#^Cannot call method fetchCol\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/ApiConsumer.php
+
+		-
+			message: '#^Cannot call method fetchRow\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/ApiConsumer.php
+
+		-
+			message: '#^Cannot call method insertMultiple\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/ApiConsumer.php
+
+		-
+			message: '#^Cannot call method select\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: Model/ResourceModel/ApiConsumer.php
+
+		-
+			message: '#^Cannot call method insert\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/Document.php
+
+		-
+			message: '#^Cannot call method update\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/Document.php
+
+		-
+			message: '#^Cannot call method delete\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Cannot call method fetchAll\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Cannot call method fetchCol\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Cannot call method fetchRow\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Cannot call method insertMultiple\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Cannot call method insertOnDuplicate\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Cannot call method select\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 4
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\ResourceModel\\Template\:\:getPdfPathForStore\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/ResourceModel/Template.php
+
+		-
+			message: '#^Cannot call method fetchAll\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/WebhookDelivery.php
+
+		-
+			message: '#^Cannot call method fetchRow\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/WebhookDelivery.php
+
+		-
+			message: '#^Cannot call method insert\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/WebhookDelivery.php
+
+		-
+			message: '#^Cannot call method lastInsertId\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/WebhookDelivery.php
+
+		-
+			message: '#^Cannot call method select\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: Model/ResourceModel/WebhookDelivery.php
+
+		-
+			message: '#^Cannot call method update\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 5
+			path: Model/ResourceModel/WebhookDelivery.php
+
+		-
+			message: '#^Cannot call method fetchAll\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/WebhookSubscription.php
+
+		-
+			message: '#^Cannot call method fetchRow\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Model/ResourceModel/WebhookSubscription.php
+
+		-
+			message: '#^Cannot call method select\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: Model/ResourceModel/WebhookSubscription.php
+
+		-
+			message: '#^Parameter \#2 \$condition of method Magento\\Framework\\Data\\Collection\\AbstractDb\:\:addFieldToFilter\(\) expects array\|string\|null, int\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Service/DocumentProcessor.php
+
+		-
+			message: '#^Parameter \#2 \$invoice of class MageOS\\DigitalSignature\\Model\\MergeField\\Context constructor expects Magento\\Sales\\Api\\Data\\InvoiceInterface\|null, Magento\\Framework\\DataObject\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/Service/DocumentProcessor.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Service\\DossierBuilder\:\:addCertificate\(\) has parameter \$entry with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Service/DossierBuilder.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Service\\DossierBuilder\:\:addDocument\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Service/DossierBuilder.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Service\\DossierBuilder\:\:addPdf\(\) has parameter \$entry with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Service/DossierBuilder.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Service\\DossierBuilder\:\:notFoundEntry\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Service/DossierBuilder.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Quote\\Api\\Data\\CartInterface\:\:setData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/Service/PaymentSignaturePreferenceApplier.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Service\\SignatureCartContext\:\:analyze\(\) should return array\{hasOptional\: bool, hasRequired\: bool\} but returns array\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/Service/SignatureCartContext.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Model\\Service\\SignatureCartContext\:\:\$analysis type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Service/SignatureCartContext.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Model/Service/TriggerHandler.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\DataProvider\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\DataProvider\:\:__construct\(\) has parameter \$meta with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\DataProvider\:\:getData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\DataProvider\:\:getMeta\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\DataProvider\:\:getPdfFileData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/DataProvider.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Model\\Template\\DataProvider\:\:\$loadedData type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\Source\\Scope\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/Source/Scope.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\Source\\Trigger\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/Source/Trigger.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\Source\\TriggerWithDefault\:\:toOptionArray\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/Template/Source/TriggerWithDefault.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:delete\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\TemplateInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/TemplateRepository.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:save\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\TemplateInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/TemplateRepository.php
+
+		-
+			message: '#^Parameter \#1 \$name of method Magento\\Framework\\HTTP\\Client\\Curl\:\:setOption\(\) expects string, int given\.$#'
+			identifier: argument.type
+			count: 7
+			path: Model/Webhook/Client.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\Webhook\\PayloadBuilder\:\:build\(\) should return string but returns bool\|string\.$#'
+			identifier: return.type
+			count: 1
+			path: Model/Webhook/PayloadBuilder.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\WebhookSubscription\\DataProvider\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/WebhookSubscription/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\WebhookSubscription\\DataProvider\:\:__construct\(\) has parameter \$meta with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/WebhookSubscription/DataProvider.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Model\\WebhookSubscription\\DataProvider\:\:getData\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/WebhookSubscription/DataProvider.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Model\\WebhookSubscription\\DataProvider\:\:\$loadedData type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Model/WebhookSubscription/DataProvider.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:delete\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\WebhookSubscriptionInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/WebhookSubscriptionRepository.php
+
+		-
+			message: '#^Parameter \#1 \$object of method Magento\\Framework\\Model\\ResourceModel\\Db\\AbstractDb\:\:save\(\) expects Magento\\Framework\\Model\\AbstractModel, MageOS\\DigitalSignature\\Api\\Data\\WebhookSubscriptionInterface given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Model/WebhookSubscriptionRepository.php
+
+		-
+			message: '#^Parameter \#1 \$modelId of method Magento\\Framework\\Model\\AbstractModel\:\:load\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Plugin/Checkout/GuestPaymentInformationManagementPlugin.php
+
+		-
+			message: '#^Use service contracts to persist entities in favour of Magento\\Quote\\Model\\QuoteIdMask\:\:load\(\) method$#'
+			identifier: bitExpertMagento.abstractModelUseServiceContract
+			count: 1
+			path: Plugin/Checkout/GuestPaymentInformationManagementPlugin.php
+
+		-
+			message: '#^Parameter \#1 \$filterGroups of method Magento\\Framework\\Api\\SearchCriteriaInterface\:\:setFilterGroups\(\) expects array\<Magento\\Framework\\Api\\Search\\FilterGroup\>\|null, array\<Magento\\Framework\\Api\\AbstractSimpleObject\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Plugin/Webapi/DocumentScopePlugin.php
+
+		-
+			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
+			identifier: class.notFound
+			count: 9
+			path: Test/Integration/Checkout/PaymentSignaturePreferenceTest.php
+
+		-
+			message: '#^Use service contracts to persist entities in favour of Magento\\Quote\\Model\\Quote\:\:save\(\) method$#'
+			identifier: bitExpertMagento.abstractModelUseServiceContract
+			count: 2
+			path: Test/Integration/Checkout/PaymentSignaturePreferenceTest.php
+
+		-
+			message: '#^Use service contracts to persist entities in favour of Magento\\Quote\\Model\\QuoteIdMask\:\:save\(\) method$#'
+			identifier: bitExpertMagento.abstractModelUseServiceContract
+			count: 1
+			path: Test/Integration/Checkout/PaymentSignaturePreferenceTest.php
+
+		-
+			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
+			identifier: class.notFound
+			count: 6
+			path: Test/Integration/Observer/DispatchWebhookTest.php
+
+		-
+			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Test/Integration/Observer/InvoiceCreatedTriggerTest.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\:\:setData\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Integration/Observer/OrderPlacedTriggerTest.php
+
+		-
+			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
+			identifier: class.notFound
+			count: 8
+			path: Test/Integration/Observer/OrderPlacedTriggerTest.php
+
+		-
+			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
+			identifier: class.notFound
+			count: 10
+			path: Test/Integration/Plugin/DocumentScopePluginTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Controller\\Adminhtml\\DossierExport\\DossierExportControllersTest\:\:controllers\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Controller/Adminhtml/DossierExport/DossierExportControllersTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Cron\\DossierExportCleanupTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Cron/DossierExportCleanupTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Cron\\DossierExportCleanupTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Cron/DossierExportCleanupTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\Notification\\Notifier\:\:expects\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/QuotaCheckTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\Provider\\ProviderConfig\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/QuotaCheckTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\Quota\\Calculator\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/QuotaCheckTest.php
+
+		-
+			message: '#^Call to an undefined method Magento\\AdminNotification\\Model\\InboxFactory\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/QuotaCheckTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\Queue\\Publisher\:\:expects\(\)\.$#'
+			identifier: method.notFound
+			count: 11
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\ResourceModel\\Document\\CollectionFactory\:\:expects\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\ResourceModel\\Document\\CollectionFactory\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 10
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\Service\\AuditTrailComplianceGate\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Framework\\App\\Config\\ScopeConfigInterface\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Store\\Model\\StoreManagerInterface\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Call to an undefined method Psr\\Log\\LoggerInterface\:\:expects\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Cron\\ReconcileTest\:\:collectionWithIds\(\) has parameter \$ids with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Cron\\ReconcileTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Cron\\ReconcileTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Cron/ReconcileTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Cron\\RetentionCleanupTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Cron/RetentionCleanupTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Cron\\RetentionCleanupTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Cron/RetentionCleanupTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Document\\Export\\ConvertToXlsxTest\:\:rowOf\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Document/Export/ConvertToXlsxTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Document\\Export\\FakeSearchCriteria\:\:setCurrentPage\(\) has parameter \$currentPage with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: Test/Unit/Model/Document/Export/ConvertToXlsxTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Document\\Export\\FakeSearchCriteria\:\:setPageSize\(\) has parameter \$pageSize with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: Test/Unit/Model/Document/Export/ConvertToXlsxTest.php
+
+		-
+			message: '#^Method class@anonymous/Test/Unit/Model/Document/Export/ConvertToXlsxTest\.php\:78\:\:__construct\(\) has parameter \$items with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Document/Export/ConvertToXlsxTest.php
+
+		-
+			message: '#^Method class@anonymous/Test/Unit/Model/Document/Export/ConvertToXlsxTest\.php\:78\:\:getItems\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Document/Export/ConvertToXlsxTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Dossier\\DossierExportDeleterTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Dossier/DossierExportDeleterTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Dossier\\DossierExportDeleterTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Dossier/DossierExportDeleterTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Dossier\\DossierExportSchedulerTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Dossier/DossierExportSchedulerTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Dossier\\DossierExportSchedulerTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Dossier/DossierExportSchedulerTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Dossier\\DossierExportStateMachineTest\:\:\$updates type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Dossier/DossierExportStateMachineTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\DossierExportTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/DossierExportTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\DossierExportTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/DossierExportTest.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\InvoiceInterface\|PHPUnit\\Framework\\MockObject\\MockObject\:\:expects\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Model/MergeField/MergeFieldProvidersTest.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Sales\\Api\\Data\\OrderInterface\|PHPUnit\\Framework\\MockObject\\MockObject\:\:expects\(\)\.$#'
+			identifier: method.notFound
+			count: 7
+			path: Test/Unit/Model/MergeField/MergeFieldProvidersTest.php
+
+		-
+			message: '#^Parameter \#1 \$order of class MageOS\\DigitalSignature\\Model\\MergeField\\Context constructor expects Magento\\Sales\\Api\\Data\\OrderInterface, Magento\\Sales\\Api\\Data\\OrderInterface\|PHPUnit\\Framework\\MockObject\\MockObject given\.$#'
+			identifier: argument.type
+			count: 6
+			path: Test/Unit/Model/MergeField/MergeFieldProvidersTest.php
+
+		-
+			message: '#^Parameter \#2 \$invoice of class MageOS\\DigitalSignature\\Model\\MergeField\\Context constructor expects Magento\\Sales\\Api\\Data\\InvoiceInterface\|null, Magento\\Sales\\Api\\Data\\InvoiceInterface\|PHPUnit\\Framework\\MockObject\\MockObject given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/MergeField/MergeFieldProvidersTest.php
+
+		-
+			message: '#^Call to new MageOS\\DigitalSignature\\Model\\MergeField\\Pool\(\) on a separate line has no effect\.$#'
+			identifier: new.resultUnused
+			count: 1
+			path: Test/Unit/Model/MergeField/PoolTest.php
+
+		-
+			message: '#^Parameter \#1 \$providers of class MageOS\\DigitalSignature\\Model\\MergeField\\Pool constructor expects array\<MageOS\\DigitalSignature\\Api\\MergeFieldProviderInterface\>, array\<string, stdClass\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/MergeField/PoolTest.php
+
+		-
+			message: '#^Cannot call method xpath\(\) on SimpleXMLElement\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Test/Unit/Model/Notification/SystemMessageRegistrationTest.php
+
+		-
+			message: '#^Parameter \#1 \.\.\.\$arg1 of function max expects non\-empty\-array, list\<int\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/Pdf/SignatureStampTest.php
+
+		-
+			message: '#^Parameter \#1 \.\.\.\$arg1 of function max expects non\-empty\-array, list\<int\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/Pdf/SignatureTagInjectorTest.php
+
+		-
+			message: '#^Parameter \#1 \$pdf of method MageOS\\DigitalSignature\\Model\\Pdf\\TagReplacer\:\:replaceSignerEmail\(\) expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Test/Unit/Model/Pdf/TagReplacerTest.php
+
+		-
+			message: '#^Parameter \#1 \$string of function strlen expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Test/Unit/Model/Pdf/TagReplacerTest.php
+
+		-
+			message: '#^Parameter \#1 \$pdfContent of method MageOS\\DigitalSignature\\Model\\Pdf\\TemplateValidator\:\:validate\(\) expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 3
+			path: Test/Unit/Model/Pdf/TemplateValidatorTest.php
+
+		-
+			message: '#^Parameter \#2 \$offset of method MageOS\\DigitalSignature\\Model\\Pdf\\Xref\\ClassicXrefReader\:\:readAt\(\) expects int, int\<0, max\>\|false given\.$#'
+			identifier: argument.type
+			count: 3
+			path: Test/Unit/Model/Pdf/Xref/ClassicXrefReaderTest.php
+
+		-
+			message: '#^Parameter \#1 \.\.\.\$arg1 of function max expects non\-empty\-array, list\<int\> given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/Pdf/Xref/PageTreeResolverTest.php
+
+		-
+			message: '#^Parameter \#2 \$offset of method MageOS\\DigitalSignature\\Model\\Pdf\\Xref\\XrefStreamReader\:\:readAt\(\) expects int, int\<0, max\>\|false given\.$#'
+			identifier: argument.type
+			count: 11
+			path: Test/Unit/Model/Pdf/Xref/XrefStreamReaderTest.php
+
+		-
+			message: '#^Parameter \#2 \$streamData of method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Pdf\\Xref\\XrefStreamReaderTest\:\:buildXrefStreamPdf\(\) expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 3
+			path: Test/Unit/Model/Pdf/Xref/XrefStreamReaderTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Provider\\AdobeSign\\ClientTest\:\:cachedSession\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Provider/AdobeSign/ClientTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Provider\\AdobeSign\\ClientTest\:\:cachedSessionJson\(\) should return string but returns bool\|string\.$#'
+			identifier: return.type
+			count: 1
+			path: Test/Unit/Model/Provider/AdobeSign/ClientTest.php
+
+		-
+			message: '#^Offset ''participantSetsInfo'' might not exist on array\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 2
+			path: Test/Unit/Model/Provider/AdobeSignTest.php
+
+		-
+			message: '#^Offset ''state'' might not exist on array\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: Test/Unit/Model/Provider/AdobeSignTest.php
+
+		-
+			message: '#^Parameter \#1 \$key of function openssl_pkey_export expects array\|OpenSSLAsymmetricKey\|OpenSSLCertificate\|string, OpenSSLAsymmetricKey\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/Provider/Docusign/ClientTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\TestSupport\\FakeCurl\:\:\$body \(string\) does not accept string\|false\.$#'
+			identifier: assign.propertyType
+			count: 2
+			path: Test/Unit/Model/Provider/Docusign/ClientTest.php
+
+		-
+			message: '#^Offset ''documents'' might not exist on array\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: Test/Unit/Model/Provider/DocusignTest.php
+
+		-
+			message: '#^Offset ''eventNotification'' might not exist on array\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 2
+			path: Test/Unit/Model/Provider/DocusignTest.php
+
+		-
+			message: '#^Offset ''notification'' might not exist on array\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 1
+			path: Test/Unit/Model/Provider/DocusignTest.php
+
+		-
+			message: '#^Offset ''recipients'' might not exist on array\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 6
+			path: Test/Unit/Model/Provider/DocusignTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Provider\\ProviderConfigTest\:\:stubStatusMapping\(\) has parameter \$rows with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Provider/ProviderConfigTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Api\\SignProviderInterface@anonymous/Test/Unit/Model/Queue/Consumer/AuditTrailFetchConsumerTest\.php\:213\:\:fetchCertificate\(\) should return MageOS\\DigitalSignature\\Model\\Provider\\Result\\AuditTrailCertificateResult but returns MageOS\\DigitalSignature\\Model\\Provider\\Result\\AuditTrailCertificateResult\|null\.$#'
+			identifier: return.type
+			count: 1
+			path: Test/Unit/Model/Queue/Consumer/AuditTrailFetchConsumerTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Queue\\Consumer\\AuditTrailFetchConsumerTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Queue/Consumer/AuditTrailFetchConsumerTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Queue\\Consumer\\AuditTrailFetchConsumerTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Queue/Consumer/AuditTrailFetchConsumerTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Queue\\Consumer\\DossierExportConsumerTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Queue/Consumer/DossierExportConsumerTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Queue\\Consumer\\DossierExportConsumerTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Queue/Consumer/DossierExportConsumerTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\Provider\\ProviderConfig\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: Test/Unit/Model/Quota/CalculatorTest.php
+
+		-
+			message: '#^Call to an undefined method MageOS\\DigitalSignature\\Model\\ResourceModel\\Document\\CollectionFactory\:\:method\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Model/Quota/CalculatorTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Service\\AuditTrailRecorderTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Service/AuditTrailRecorderTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Model\\Service\\AuditTrailRecorderTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Service/AuditTrailRecorderTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Service\\DossierBuilderTest\:\:build\(\) has parameter \$documentIds with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Service/DossierBuilderTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Service\\DossierBuilderTest\:\:build\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Service/DossierBuilderTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Service\\DossierBuilderTest\:\:build\(\) should return array\{manifest\: array, files\: array\<string, string\>\} but returns array\{manifest\: mixed, files\: array\<0\|string, string\|false\>\}\.$#'
+			identifier: return.type
+			count: 1
+			path: Test/Unit/Model/Service/DossierBuilderTest.php
+
+		-
+			message: '#^Parameter \#1 \$json of function json_decode expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/Service/DossierBuilderTest.php
+
+		-
+			message: '#^Parameter \#1 \$name of method ZipArchive\:\:getFromName\(\) expects string, string\|false given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Model/Service/DossierBuilderTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Service\\TriggerHandlerTest\:\:buildOrder\(\) has parameter \$items with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Model/Service/TriggerHandlerTest.php
+
+		-
+			message: '#^Parameter \#2 \$haystack of static method PHPUnit\\Framework\\Assert\:\:assertStringContainsString\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 2
+			path: Test/Unit/Model/Webhook/ClientTest.php
+
+		-
+			message: '#^ArrayObject\<\*NEVER\*, \*NEVER\*\> does not accept Magento\\Framework\\Api\\Filter\.$#'
+			identifier: offsetAssign.valueType
+			count: 1
+			path: Test/Unit/Plugin/Webapi/DocumentScopePluginTest.php
+
+		-
+			message: '#^Offset 0 might not exist on array\<Magento\\Framework\\Api\\Filter\>\|null\.$#'
+			identifier: offsetAccess.notFound
+			count: 7
+			path: Test/Unit/Plugin/Webapi/DocumentScopePluginTest.php
+
+		-
+			message: '#^Parameter \#1 \$conditionType of method Magento\\Framework\\Api\\Filter\:\:setConditionType\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Plugin/Webapi/DocumentScopePluginTest.php
+
+		-
+			message: '#^Parameter \#1 \$field of method Magento\\Framework\\Api\\Filter\:\:setField\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Plugin/Webapi/DocumentScopePluginTest.php
+
+		-
+			message: '#^Parameter \#1 \$value of method Magento\\Framework\\Api\\Filter\:\:setValue\(\) expects string, string\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Plugin/Webapi/DocumentScopePluginTest.php
+
+		-
+			message: '#^Parameter \#2 \$haystack of static method PHPUnit\\Framework\\Assert\:\:assertCount\(\) expects Countable\|iterable, array\<Magento\\Framework\\Api\\Filter\>\|null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Plugin/Webapi/DocumentScopePluginTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Ui\\Component\\Listing\\Column\\DocumentActionsTest\:\:\$joinLeftCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Ui/Component/Listing/Column/DocumentActionsTest.php
+
+		-
+			message: '#^Property MageOS\\DigitalSignature\\Test\\Unit\\Ui\\Component\\Listing\\Column\\DocumentActionsTest\:\:\$updateCalls type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Test/Unit/Ui/Component/Listing/Column/DocumentActionsTest.php
+
+		-
+			message: '#^Access to an undefined property DOMNameSpaceNode\|DOMNode\:\:\$textContent\.$#'
+			identifier: property.notFound
+			count: 1
+			path: Test/Unit/Webapi/DocumentOutputExclusionTest.php
+
+		-
+			message: '#^Argument of an invalid type DOMNodeList\<DOMNameSpaceNode\|DOMNode\>\|false supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 2
+			path: Test/Unit/Webapi/DocumentOutputExclusionTest.php
+
+		-
+			message: '#^Call to an undefined method DOMNameSpaceNode\|DOMNode\:\:getAttribute\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: Test/Unit/Webapi/DocumentOutputExclusionTest.php
+
+		-
+			message: '#^Parameter \#2 \$contextNode of method DOMXPath\:\:query\(\) expects DOMNode\|null, DOMNameSpaceNode\|DOMNode given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Test/Unit/Webapi/DocumentOutputExclusionTest.php
+
+		-
+			message: '#^Variable \$typeItem in PHPDoc tag @var does not match any variable in the foreach loop\: \$method$#'
+			identifier: varTag.differentVariable
+			count: 1
+			path: Test/Unit/Webapi/DocumentOutputExclusionTest.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\TestSupport\\FakeCurl\:\:post\(\) has parameter \$params with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: TestSupport/FakeCurl.php
+
+		-
+			message: '#^Return type \(void\) of method MageOS\\DigitalSignature\\TestSupport\\FakeCurl\:\:get\(\) should be compatible with return type \(array\) of method Magento\\Framework\\HTTP\\ClientInterface\:\:get\(\)$#'
+			identifier: method.childReturnType
+			count: 1
+			path: TestSupport/FakeCurl.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\TestSupport\\SequencedCurlFactory\:\:create\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: TestSupport/SequencedCurlFactory.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\ApiConsumerActions\:\:__construct\(\) has parameter \$components with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/ApiConsumerActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\ApiConsumerActions\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/ApiConsumerActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\ApiConsumerActions\:\:prepareDataSource\(\) has parameter \$dataSource with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/ApiConsumerActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\ApiConsumerActions\:\:prepareDataSource\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/ApiConsumerActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DocumentActions\:\:__construct\(\) has parameter \$components with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DocumentActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DocumentActions\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DocumentActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DocumentActions\:\:documentIdsWithCertificate\(\) has parameter \$items with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DocumentActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DocumentActions\:\:prepareDataSource\(\) has parameter \$dataSource with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DocumentActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DocumentActions\:\:prepareDataSource\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DocumentActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DossierExportActions\:\:__construct\(\) has parameter \$components with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DossierExportActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DossierExportActions\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DossierExportActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DossierExportActions\:\:prepareDataSource\(\) has parameter \$dataSource with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DossierExportActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\DossierExportActions\:\:prepareDataSource\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/DossierExportActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\TemplateActions\:\:__construct\(\) has parameter \$components with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/TemplateActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\TemplateActions\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/TemplateActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\TemplateActions\:\:prepareDataSource\(\) has parameter \$dataSource with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/TemplateActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\TemplateActions\:\:prepareDataSource\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/TemplateActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\WebhookSubscriptionActions\:\:__construct\(\) has parameter \$components with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/WebhookSubscriptionActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\WebhookSubscriptionActions\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/WebhookSubscriptionActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\WebhookSubscriptionActions\:\:prepareDataSource\(\) has parameter \$dataSource with no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/WebhookSubscriptionActions.php
+
+		-
+			message: '#^Method MageOS\\DigitalSignature\\Ui\\Component\\Listing\\Column\\WebhookSubscriptionActions\:\:prepareDataSource\(\) return type has no value type specified in iterable type array\.$#'
+			identifier: missingType.iterableValue
+			count: 1
+			path: Ui/Component/Listing/Column/WebhookSubscriptionActions.php

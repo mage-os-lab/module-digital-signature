@@ -23,4 +23,18 @@
             </argument>
         </arguments>
     </type>
+
+    <!--
+        Applies the signature opt-in choice (sent as a payment extension attribute,
+        see etc/extension_attributes.xml) to the quote before the order is created,
+        synchronously in the same request. See PaymentSignaturePreferenceApplier.
+    -->
+    <type name="Magento\Checkout\Api\PaymentInformationManagementInterface">
+        <plugin name="digitalsignature_payment_information_signature"
+                type="MageOS\DigitalSignature\Plugin\Checkout\PaymentInformationManagementPlugin"/>
+    </type>
+    <type name="Magento\Checkout\Api\GuestPaymentInformationManagementInterface">
+        <plugin name="digitalsignature_guest_payment_information_signature"
+                type="MageOS\DigitalSignature\Plugin\Checkout\GuestPaymentInformationManagementPlugin"/>
+    </type>
 </config>

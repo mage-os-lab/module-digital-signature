@@ -4,6 +4,60 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] - 2026-12-17
+### Added
+- **Checkout**: the "signature requested" opt-in is now applied to the quote synchronously,
+  in the same request that places the order (`PaymentInformationManagementPlugin`,
+  `GuestPaymentInformationManagementPlugin`, `PaymentSignaturePreferenceApplier`), and carried
+  to the order by a new `CopySignaturePreferenceToOrder` observer. Closes a race between the
+  async "signature requested" AJAX call on the cart checkbox and order placement, where the
+  order could be created before the preference was saved.
+- First `Test/Integration` suite: real-DB coverage for the order-placed and invoice-created
+  triggers (`TriggerHandler` via `etc/events.xml`), verified against a real Magento install
+  (mandatory/optional template resolution, the `digitalsignature_requested` column round-trip,
+  module-disabled short-circuit, and the "only on first invoice creation" guard). CI's
+  `integration_test` job, disabled until now for lack of any test, is back to its default (on).
+- `Test/Integration` coverage for the payment-signature-preference race fix: the
+  `digitalsignature_requested` extension attribute is applied to the quote by the webapi_rest
+  checkout plugins and copied to the order by `CopySignaturePreferenceToOrder`, for both a
+  logged-in customer and a guest checkout through the masked cart id.
+- `Test/Integration` coverage for `DispatchWebhook`: an active subscription receives a delivery
+  row with the expected JSON payload, store-scoped and disabled subscriptions are skipped,
+  `digital_signature/webhooks/enabled` gates the whole observer, and only a `status_change` log
+  event triggers it.
+- `Test/Integration` coverage for `DocumentScopePlugin`: an API consumer mapped to a store sees
+  its documents through both `getById` and `getList`, an out-of-scope document is masked as a
+  404, a disabled or unmapped consumer is fail-closed to zero results, and a non-integration
+  caller (e.g. admin token) stays unrestricted.
+
+### Fixed
+- **Orders grid**: the "Generate signature documents" mass action never appeared in Sales >
+  Orders because `massaction` was declared outside the `listingToolbar` the core grid expects
+  it in.
+- **PDF templates**: a template with merge fields (`{FIELD:...}`) but no `{WSIGN}` tag was
+  accepted even though the provider has no signature box to place; it is now rejected like a
+  template with no replaceable content at all. Merge field values are also re-encoded to
+  Windows-1252 before being written into the PDF content stream, which uses single-byte simple
+  fonts: UTF-8 bytes (e.g. the euro sign) were rendering as mojibake.
+- **Translations**: escaped apostrophes (`\'`) in the CSV locale files rendered literally
+  instead of as `'`; where the escape was in the translation key itself, the string stayed
+  untranslated in every locale. Added the missing `it_IT` translation for the audit-trail
+  configuration warning.
+- **Admin menu**: moved under Sales instead of its own top-level entry.
+- **Security**: provider credentials (WsSign/AdobeSign/DocuSign tokens, passwords, the DocuSign
+  JWT private key) are now marked `#[\SensitiveParameter]` so PHP redacts them from uncaught-
+  exception backtraces.
+
+### Changed
+- Adopted PHPStan level 8 (`bitexpert/phpstan-magento`) and the official Magento coding
+  standard; fixed the real findings (missing `Http` narrowing before `getPostValue()`/
+  `getPost()`, an unguarded possibly-null grid filter).
+- Hardened the `check-extension` CI workflow: GitHub Actions pinned to commit SHAs, `contents:
+  read` permissions, a `composer audit` job, and a Dependabot config; added `SECURITY.md` and
+  `.gitattributes` export-ignore rules.
+- Documentation (`README.md`, `docs/getting-started.md`, `docs/troubleshooting.md`) no longer
+  gives install instructions for the Hyvä satellite module, which is not published yet.
+
 ## [0.6.5] - 2026-12-02
 ### Compatibility
 - **Mage-OS 4.0.0** is now supported and verified: clean `composer require` (path-repository,

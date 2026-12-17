@@ -9,6 +9,7 @@ use Magento\Backend\Block\Widget\Grid\Column;
 use Magento\Backend\Block\Widget\Grid\Extended;
 use Magento\Backend\Helper\Data as BackendHelper;
 use Magento\Catalog\Model\ResourceModel\Product\CollectionFactory as ProductCollectionFactory;
+use Magento\Framework\App\Request\Http;
 
 /**
  * Griglia prodotti assegnabili al template (stile "Prodotti in categoria").
@@ -59,7 +60,7 @@ class Product extends Extended
             if (empty($productIds)) {
                 $productIds = 0;
             }
-            if ($column->getFilter()->getValue()) {
+            if ($column->getFilter() && $column->getFilter()->getValue()) {
                 $this->getCollection()->addFieldToFilter('entity_id', ['in' => $productIds]);
             } elseif ($productIds) {
                 $this->getCollection()->addFieldToFilter('entity_id', ['nin' => $productIds]);
@@ -122,7 +123,9 @@ class Product extends Extended
      */
     protected function _getSelectedProducts(): array
     {
-        $products = $this->getRequest()->getPost('selected_products');
+        /** @var Http $request */
+        $request = $this->getRequest();
+        $products = $request->getPost('selected_products');
         if ($products !== null) {
             return array_map('intval', (array)$products);
         }

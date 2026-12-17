@@ -6,7 +6,8 @@
             <block class="Magento\Framework\View\Element\Template"
                    name="digitalsignature.cart.signature"
                    before="checkout.cart.methods"
-                   template="MageOS_DigitalSignature::checkout/cart/signature.phtml">
+                   template="MageOS_DigitalSignature::checkout/cart/signature.phtml"
+                   cacheable="false">
                 <arguments>
                     <argument name="signature_view_model" xsi:type="object">MageOS\DigitalSignature\Model\ViewModel\SignatureRequest</argument>
                 </arguments>

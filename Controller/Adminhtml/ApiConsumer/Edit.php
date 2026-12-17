@@ -5,6 +5,7 @@ namespace MageOS\DigitalSignature\Controller\Adminhtml\ApiConsumer;
 
 use MageOS\DigitalSignature\Api\ApiConsumerRepositoryInterface;
 use Magento\Backend\App\Action;
+use Magento\Backend\Model\View\Result\Page;
 use Magento\Framework\App\Action\HttpGetActionInterface;
 use Magento\Framework\Controller\ResultInterface;
 use Magento\Framework\Exception\NoSuchEntityException;
@@ -39,6 +40,7 @@ class Edit extends Action implements HttpGetActionInterface
             $title = __('New API integration');
         }
 
+        /** @var Page $resultPage */
         $resultPage = $this->resultPageFactory->create();
         $resultPage->setActiveMenu('MageOS_DigitalSignature::api_consumer');
         $resultPage->getConfig()->getTitle()->prepend($title);

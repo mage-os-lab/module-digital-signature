@@ -29,7 +29,12 @@ class Client
     /**
      * @throws ProviderException
      */
-    public function fetchToken(string $platformUrl, string $tenant, string $username, string $password): string
+    public function fetchToken(
+        string $platformUrl,
+        string $tenant,
+        string $username,
+        #[\SensitiveParameter] string $password
+    ): string
     {
         $curl = $this->createCurl();
         $curl->addHeader('Content-Type', 'application/x-www-form-urlencoded');
@@ -59,7 +64,7 @@ class Client
      */
     public function uploadDocument(
         string $platformUrl,
-        string $token,
+        #[\SensitiveParameter] string $token,
         string $owner,
         string $fileName,
         string $pdfContent
@@ -94,7 +99,12 @@ class Client
      * @return array<string, mixed> decoded response
      * @throws ProviderException
      */
-    public function shareDocument(string $platformUrl, string $token, string $guid, array $sharePayload): array
+    public function shareDocument(
+        string $platformUrl,
+        #[\SensitiveParameter] string $token,
+        string $guid,
+        array $sharePayload
+    ): array
     {
         $curl = $this->createJsonCurl($token);
         $url = rtrim($platformUrl, '/') . '/api/v6/consumer/document/' . rawurlencode($guid) . '/share';
@@ -107,7 +117,7 @@ class Client
      * @return array<string, mixed>|null null = 404 (expired/cancelled on the provider side)
      * @throws ProviderException
      */
-    public function getDocument(string $platformUrl, string $token, string $guid): ?array
+    public function getDocument(string $platformUrl, #[\SensitiveParameter] string $token, string $guid): ?array
     {
         $curl = $this->createJsonCurl($token);
         $url = rtrim($platformUrl, '/') . '/api/v2/consumer/document/' . rawurlencode($guid);
@@ -123,7 +133,7 @@ class Client
      * @return string binary content of the signed PDF
      * @throws ProviderException
      */
-    public function downloadDocument(string $platformUrl, string $token, string $guid): string
+    public function downloadDocument(string $platformUrl, #[\SensitiveParameter] string $token, string $guid): string
     {
         $curl = $this->createCurl();
         $curl->addHeader('Authorization', 'Bearer ' . $token);
@@ -146,7 +156,7 @@ class Client
      *
      * @throws ProviderException
      */
-    public function deleteDocument(string $platformUrl, string $token, string $guid): void
+    public function deleteDocument(string $platformUrl, #[\SensitiveParameter] string $token, string $guid): void
     {
         $curl = $this->createCurl();
         $curl->addHeader('Authorization', 'Bearer ' . $token);
@@ -166,7 +176,7 @@ class Client
         return $curl;
     }
 
-    private function createJsonCurl(string $token): Curl
+    private function createJsonCurl(#[\SensitiveParameter] string $token): Curl
     {
         $curl = $this->createCurl();
         $curl->addHeader('Content-Type', 'application/json');

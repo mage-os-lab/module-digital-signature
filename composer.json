@@ -13,12 +13,16 @@
             "email": "sviluppo.digitalway@gmail.com"
         }
     ],
+    "support": {
+        "security": "security@mage-os.org"
+    },
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "ext-zlib": "*",
         "ext-zip": "*",
         "phpoffice/phpspreadsheet": "^1.29 || ^2.1",
         "magento/framework": ">=103.0.4",
+        "magento/module-admin-notification": ">=100.4.3",
         "magento/module-backend": ">=102.0.4",
         "magento/module-catalog": ">=104.0.4",
         "magento/module-checkout": ">=100.4.4",
@@ -30,6 +34,13 @@
         "magento/module-sales": ">=103.0.4",
         "magento/module-store": ">=101.1.4",
         "magento/module-ui": ">=101.2.4"
+    },
+    "require-dev": {
+        "bitexpert/phpstan-magento": "^0.45",
+        "magento/magento-coding-standard": "^42",
+        "phpstan/extension-installer": "^1.4",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5"
     },
     "repositories": [
         {
@@ -48,6 +59,7 @@
     "config": {
         "allow-plugins": {
             "dealerdirect/phpcodesniffer-composer-installer": true,
+            "phpstan/extension-installer": true,
             "magento/*": true
         }
     }

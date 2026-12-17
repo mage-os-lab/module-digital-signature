@@ -261,7 +261,7 @@ class Client
     private function generateJwt(
         string $integrationKey,
         string $userId,
-        string $privateKeyPem,
+        #[\SensitiveParameter] string $privateKeyPem,
         string $audience
     ): string {
         $header = json_encode(['alg' => 'RS256', 'typ' => 'JWT']);
@@ -313,7 +313,7 @@ class Client
         return $curl;
     }
 
-    private function createCurlWithAuth(string $accessToken): Curl
+    private function createCurlWithAuth(#[\SensitiveParameter] string $accessToken): Curl
     {
         $curl = $this->createCurl();
         $curl->addHeader('Authorization', 'Bearer ' . $accessToken);

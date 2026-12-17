@@ -4,6 +4,7 @@
     <menu>
         <add id="MageOS_DigitalSignature::digitalsignature" title="Digital Signature" translate="title"
              module="MageOS_DigitalSignature" sortOrder="55"
+             parent="Magento_Sales::sales"
              resource="MageOS_DigitalSignature::digitalsignature"/>
         <add id="MageOS_DigitalSignature::template" title="Document templates" translate="title"
              module="MageOS_DigitalSignature" sortOrder="10"

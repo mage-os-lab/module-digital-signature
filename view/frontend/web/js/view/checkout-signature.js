@@ -1,8 +1,16 @@
 /**
  * KO component for the one-page checkout (Luma): signature opt-in checkbox in the
  * payment step. The config (mandatory/requested/url/formKey/label/note) is
- * injected server-side by LayoutProcessorPlugin; the choice is persisted with
- * the same AJAX endpoint as cart/minicart.
+ * injected server-side by LayoutProcessorPlugin.
+ *
+ * The choice is persisted two ways:
+ * - asynchronously, via the same AJAX endpoint as cart/minicart (SetRequested),
+ *   so it survives if the customer reloads or goes back to the cart;
+ * - authoritatively, mirrored into the signature-preference shared model, read
+ *   by payment-default-signature-mixin and sent as a payment extension attribute
+ *   with the place-order request itself. This second path is what order creation
+ *   actually relies on: it travels in the same request that creates the order, so
+ *   it cannot race with it the way the async AJAX save could.
  *
  * For mandatory templates the checkbox is pre-selected but deselectable:
  * if the user unchecks it, a validator registered on place order blocks
@@ -13,8 +21,9 @@ define([
     'jquery',
     'Magento_Checkout/js/model/payment/additional-validators',
     'Magento_Ui/js/modal/alert',
-    'mage/translate'
-], function (Component, $, additionalValidators, alert, $t) {
+    'mage/translate',
+    'MageOS_DigitalSignature/js/model/signature-preference'
+], function (Component, $, additionalValidators, alert, $t, signaturePreference) {
     'use strict';
 
     return Component.extend({
@@ -40,6 +49,12 @@ define([
             this._super();
             additionalValidators.registerValidator(this);
 
+            // Authoritative value for order placement (see module doc above).
+            signaturePreference.requested(this.requested());
+            this.requested.subscribe(function (value) {
+                signaturePreference.requested(value);
+            });
+
             return this;
         },
 
@@ -61,11 +76,14 @@ define([
         },
 
         /**
-         * Persists the choice (for optional templates; for mandatory ones the
-         * document is generated server-side regardless).
+         * Persists the choice on the quote (for optional templates; for mandatory
+         * ones the document is generated server-side regardless). This is a
+         * best-effort save for persistence across page reloads; it is not what
+         * order placement relies on (see module doc above).
          */
         toggle: function () {
             var previousRequested = !this.requested(),
+                valueBeingSaved = this.requested(),
                 self = this;
 
             if (!this.url) {
@@ -80,7 +98,7 @@ define([
                 type: 'POST',
                 dataType: 'json',
                 data: {
-                    requested: this.requested() ? 1 : 0,
+                    requested: valueBeingSaved ? 1 : 0,
                     form_key: this.formKey
                 },
                 showLoader: false

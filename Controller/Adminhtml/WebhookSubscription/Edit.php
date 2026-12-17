@@ -5,6 +5,7 @@ namespace MageOS\DigitalSignature\Controller\Adminhtml\WebhookSubscription;
 
 use MageOS\DigitalSignature\Api\WebhookSubscriptionRepositoryInterface;
 use Magento\Backend\App\Action;
+use Magento\Backend\Model\View\Result\Page;
 use Magento\Framework\App\Action\HttpGetActionInterface;
 use Magento\Framework\Controller\Result\Redirect;
 use Magento\Framework\Controller\ResultInterface;
@@ -26,6 +27,7 @@ class Edit extends Action implements HttpGetActionInterface
     public function execute(): ResultInterface
     {
         $id = (int)$this->getRequest()->getParam('subscription_id');
+        /** @var Page $resultPage */
         $resultPage = $this->resultPageFactory->create();
         $resultPage->setActiveMenu('MageOS_DigitalSignature::webhook_subscription');
 

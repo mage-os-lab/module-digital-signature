@@ -11,6 +11,7 @@ use MageOS\DigitalSignature\Model\TemplateFactory;
 use Magento\Backend\App\Action;
 use Magento\Framework\App\Action\HttpPostActionInterface;
 use Magento\Framework\App\Request\DataPersistorInterface;
+use Magento\Framework\App\Request\Http;
 use Magento\Framework\Controller\Result\Redirect;
 use Magento\Framework\Exception\LocalizedException;
 use Magento\Framework\Exception\NoSuchEntityException;
@@ -37,7 +38,9 @@ class Save extends Action implements HttpPostActionInterface
     public function execute(): Redirect
     {
         $resultRedirect = $this->resultRedirectFactory->create();
-        $data = $this->getRequest()->getPostValue();
+        /** @var Http $request */
+        $request = $this->getRequest();
+        $data = $request->getPostValue();
         if (!$data) {
             return $resultRedirect->setPath('*/*/');
         }

@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!--
+    Carries the signature opt-in choice inside the same payment-information/place-order
+    request that creates the order, instead of relying on the separate async AJAX call
+    that persists it on the quote (checkout-signature.js / signature-toggle.js). That
+    separate call can still race with order placement; this attribute makes the final
+    value authoritative regardless of timing (see PaymentSignaturePreferenceApplier).
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Api/etc/extension_attributes.xsd">
+    <extension_attributes for="Magento\Quote\Api\Data\PaymentInterface">
+        <attribute code="digitalsignature_requested" type="boolean"/>
+    </extension_attributes>
+</config>

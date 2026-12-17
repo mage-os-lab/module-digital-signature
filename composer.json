@@ -20,7 +20,7 @@
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "ext-zlib": "*",
         "ext-zip": "*",
-        "phpoffice/phpspreadsheet": "^1.29 || ^2.1",
+        "phpoffice/phpspreadsheet": "^5.13.0",
         "magento/framework": ">=103.0.4",
         "magento/module-admin-notification": ">=100.4.3",
         "magento/module-backend": ">=102.0.4",

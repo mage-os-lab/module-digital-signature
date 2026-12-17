@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.1] - 2026-12-17
+### Fixed
+- `composer.json`'s `support.security` was a bare email address; Composer's schema requires a
+  URL, which broke `composer audit`, PHPStan, the coding-standard check and Dependabot in CI.
+  Points at `SECURITY.md` instead.
+- `PaymentSignaturePreferenceTest` set a shipping method without enabling
+  `carriers/flatrate/active` first (disabled by default in a fresh Magento install), failing
+  every `integration_test` matrix entry in CI.
+
 ## [0.7.0] - 2026-12-17
 ### Added
 - **Checkout**: the "signature requested" opt-in is now applied to the quote synchronously,

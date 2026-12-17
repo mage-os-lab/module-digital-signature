@@ -65,6 +65,7 @@ class PaymentSignaturePreferenceTest extends TestCase
 {
     /**
      * @magentoDataFixture Magento/Customer/_files/customer.php
+     * @magentoConfigFixture current_store carriers/flatrate/active 1
      */
     public function testCustomerOptInIsAppliedToTheQuoteAndCopiedToTheOrderOnSubmit(): void
     {
@@ -95,6 +96,7 @@ class PaymentSignaturePreferenceTest extends TestCase
 
     /**
      * @magentoDataFixture Magento/Customer/_files/customer.php
+     * @magentoConfigFixture current_store carriers/flatrate/active 1
      */
     public function testNoOptInLeavesTheQuoteAndOrderFlagUnset(): void
     {
@@ -121,6 +123,7 @@ class PaymentSignaturePreferenceTest extends TestCase
 
     /**
      * @magentoConfigFixture current_store payment/checkmo/active 1
+     * @magentoConfigFixture current_store carriers/flatrate/active 1
      */
     public function testGuestOptInIsCarriedToTheOrderThroughTheMaskedCartId(): void
     {

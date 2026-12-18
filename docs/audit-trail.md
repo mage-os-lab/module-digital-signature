@@ -98,13 +98,13 @@ bin/magento queue:consumers:start digitalsignatureAuditTrailFetch &
 
 ## Download the certificate
 
-In **Digital Signature > Signature documents**, the *Actions* column shows **Download
+In **Sales > Digital Signature > Signature documents**, the *Actions* column shows **Download
 certificate** for documents whose certificate has been fetched and not yet purged. It requires
 the *Signature documents* ACL resource.
 
 ## Export a dossier
 
-To hand evidence to a lawyer or an auditor, select documents in **Digital Signature >
+To hand evidence to a lawyer or an auditor, select documents in **Sales > Digital Signature >
 Signature documents** and choose **Export dossier (ZIP)** from the mass actions. The ZIP
 contains, for each document:
 
@@ -161,7 +161,7 @@ documents you select:
   tells you when it is ready (or why it failed).
 - **Above `max_documents`** (default 500): the export is refused. Narrow the selection.
 
-Queued exports are listed in **Digital Signature > Dossier exports**, visible to every admin
+Queued exports are listed in **Sales > Digital Signature > Dossier exports**, visible to every admin
 with the same ACL resource: status, requester, documents and how many have been processed,
 size, dates and the error of a failed export. **Download** is available for ready exports;
 **Delete** removes the export and its ZIP immediately. The ZIP contains personal data, so it is

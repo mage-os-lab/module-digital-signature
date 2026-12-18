@@ -20,7 +20,7 @@ Use either an admin token or a Magento **integration** (recommended for machine-
 1. **System > Extensions > Integrations > Add New Integration**, grant the resources
    *Digital Signature > Signature documents* and, to generate/regenerate, *Document actions
    (API)*. Activate it and copy the access token.
-2. Map the integration to its stores under **Digital Signature > API Integrations** (see
+2. Map the integration to its stores under **Sales > Digital Signature > API Integrations** (see
    [Store scoping](#store-scoping)). An integration that is not mapped sees no documents at all.
 3. On Magento 2.4.4+, integration access tokens are accepted as bearer tokens only when
    *Stores > Configuration > Services > OAuth > Consumer Settings > Allow OAuth Access Tokens
@@ -150,7 +150,7 @@ Integrations are scoped by store, fail-closed:
 | Caller | Documents visible |
 |---|---|
 | Admin token | All stores |
-| Integration mapped and enabled under *Digital Signature > API Integrations* | Only the mapped stores |
+| Integration mapped and enabled under *Sales > Digital Signature > API Integrations* | Only the mapped stores |
 | Integration not mapped, or mapping disabled | None |
 
 A document or order outside the caller's scope answers `404 Not Found`, not `403`, so the API

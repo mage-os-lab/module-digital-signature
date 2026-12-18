@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.6] - 2026-12-18
+### Changed
+- Updated `actions/checkout` from `4.4.0` to `7.0.1` in `.github/workflows/check-extension.yaml`.
+- Configured `dependabot.yml` to ignore incompatible major bumps for `phpoffice/phpspreadsheet` (`>=3.0.0`) and `phpunit/phpunit` (`>=11.0.0`).
+
+### Fixed
+- Updated installation constraints in `README.md` and `docs/getting-started.md` from `^0.6` to `^0.7` and updated admin menu paths across `README.md` and `docs/*.md` to `Sales > Digital Signature > ...` (#10).
+
 ## [0.7.5] - 2026-12-18
 ### Fixed
 - Replaced `Magento/Sales/_files/order.php` in the Observer and Plugin integration tests with a

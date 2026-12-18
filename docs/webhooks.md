@@ -12,7 +12,7 @@ asynchronously through the message queue, with retries and backoff.
    bin/magento config:set digital_signature/webhooks/enabled 1
    ```
 
-2. **Digital Signature > Webhook > New Webhook Subscription** and fill in:
+2. **Sales > Digital Signature > Webhook > New Webhook Subscription** and fill in:
    - **Target URL**: an `http` or `https` URL (use `https` in production).
    - **HMAC Secret**: a long random string shared with the receiver. It is stored encrypted and
      is required when the subscription is created. Leave it empty on edit to keep the current

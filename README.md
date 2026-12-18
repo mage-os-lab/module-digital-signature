@@ -81,7 +81,7 @@ remains with the human maintainer.
    is not on Packagist yet, so first tell Composer where it lives:
     ```
     composer config repositories.mage-os-digital-signature vcs https://github.com/mage-os-lab/module-digital-signature
-    composer require mage-os/module-digital-signature:^0.6
+    composer require mage-os/module-digital-signature:^0.7
     ```
 2. Enable the module:
     ```
@@ -116,9 +116,9 @@ Configuration lives under **Stores > Configuration > Mage-OS > Digital Signature
 - **Email notifications**: sender, admin recipient, and templates for each event (document
   ready, signed, expired/rejected, error).
 
-PDF templates and their placeholders are managed under **Digital Signature > Document
-Templates** in the admin panel; generated documents and their status under **Digital Signature >
-Signed Documents**.
+PDF templates and their placeholders are managed under **Sales > Digital Signature > Document
+templates** in the admin panel; generated documents and their status under **Sales > Digital Signature >
+Signature documents**.
 
 ## Documentation
 

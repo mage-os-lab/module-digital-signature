@@ -4,6 +4,13 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      # phpoffice/phpspreadsheet >=3 requires PHP >=8.2 and Magento 2.4.7-2.4.9 / Mage-OS 4.2 pin 2.4.x
+      - dependency-name: "phpoffice/phpspreadsheet"
+        versions: [">=3.0.0"]
+      # phpunit/phpunit >=11 drops PHP 8.1/8.2 and Magento 2.4.7-2.4.8 use PHPUnit 9.6 / 10.5
+      - dependency-name: "phpunit/phpunit"
+        versions: [">=11.0.0"]
   - package-ecosystem: github-actions
     directory: /
     schedule:

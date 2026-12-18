@@ -19,7 +19,7 @@ requiring it.
 
 ```bash
 composer config repositories.mage-os-digital-signature vcs https://github.com/mage-os-lab/module-digital-signature
-composer require mage-os/module-digital-signature:^0.6
+composer require mage-os/module-digital-signature:^0.7
 bin/magento module:enable MageOS_DigitalSignature
 bin/magento setup:upgrade
 bin/magento setup:di:compile          # production mode only
@@ -82,13 +82,13 @@ see [audit-trail.md](audit-trail.md) before going live.
 
 Then, in the admin:
 
-1. **Digital Signature > Document templates > New Template**: upload a PDF, place the
+1. **Sales > Digital Signature > Document templates > New Template**: upload a PDF, place the
    signature box with the visual PDF builder (it writes a `{WSIGN#width,height#email}` tag into
    the PDF), choose the scope (*Cart/Order* or *Product*) and whether the signature is
    *required*.
 2. Place an order on the storefront. For an optional template, tick the signature checkbox in
    the cart, minicart or checkout; a required template always generates a document.
-3. **Digital Signature > Signature documents**: the document moves `pending → generated → sent`.
+3. **Sales > Digital Signature > Signature documents**: the document moves `pending → generated → sent`.
    The dummy provider sends no callback, so the move to `signed` happens when the reconcile
    cron polls it: a `sent` document is re-checked once it has been idle for 15 minutes, and
    reported as signed if `auto_sign_delay` seconds have passed since it was sent. The signed

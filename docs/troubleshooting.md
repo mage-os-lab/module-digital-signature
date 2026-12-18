@@ -120,7 +120,7 @@ Details in [webhooks.md](webhooks.md).
 
 ## REST API returns 404 for an existing document
 
-The integration is not mapped to the document's store under **Digital Signature > API
+The integration is not mapped to the document's store under **Sales > Digital Signature > API
 Integrations**, or the mapping is disabled. Out-of-scope documents answer `404` on purpose.
 See [rest-api.md](rest-api.md#store-scoping).
 

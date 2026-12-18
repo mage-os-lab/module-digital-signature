@@ -7,7 +7,7 @@ fields can be set per website and store view.
 ## Templates
 
 A template is a PDF plus the rules that decide when a document is generated from it
-(**Digital Signature > Document templates**).
+(**Sales > Digital Signature > Document templates**).
 
 | Template field | Meaning |
 |---|---|

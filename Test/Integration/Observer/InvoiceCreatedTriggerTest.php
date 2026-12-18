@@ -31,7 +31,7 @@ class InvoiceCreatedTriggerTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/general/enabled 1
      * @magentoConfigFixture current_store digital_signature/general/default_trigger invoice_created
      * @magentoConfigFixture current_store digital_signature/general/provider dummy

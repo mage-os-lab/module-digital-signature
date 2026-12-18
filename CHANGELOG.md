@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.5] - 2026-12-18
+### Fixed
+- Replaced `Magento/Sales/_files/order.php` in the Observer and Plugin integration tests with a
+  self-contained `Test/Integration/_files/order.php` fixture so test setup no longer pulls in
+  `Magento/Catalog/_files/product_simple.php`. Saving that catalog product/category inside
+  `Transaction::startTest()` triggered 144 `fopen(.../var/cache/mage-tags/mage---c8c_CAT_*)`
+  warnings in `colinmollenhour/cache-backend-file` on `magento/project-community-edition:2.4.7-p10`
+  before PHPUnit's test-level error handler was active.
+
 ## [0.7.4] - 2026-12-18
 ### Fixed
 - `EnsuresCacheTagsDirectory`'s `setUp()` hook (v0.7.3) still ran too late: `@magentoDataFixture`

@@ -40,7 +40,7 @@ class DispatchWebhookTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/webhooks/enabled 1
      */
     public function testActiveGlobalSubscriptionReceivesADeliveryWithTheExpectedPayload(): void
@@ -74,7 +74,7 @@ class DispatchWebhookTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/webhooks/enabled 1
      */
     public function testSubscriptionScopedToAnotherStoreIsNotNotified(): void
@@ -93,7 +93,7 @@ class DispatchWebhookTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/webhooks/enabled 1
      */
     public function testDisabledSubscriptionIsNotNotified(): void
@@ -112,7 +112,7 @@ class DispatchWebhookTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/webhooks/enabled 0
      */
     public function testNothingHappensWhenWebhooksAreDisabledGlobally(): void
@@ -131,7 +131,7 @@ class DispatchWebhookTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/webhooks/enabled 1
      */
     public function testLogEventsOtherThanStatusChangeDoNotDispatchAWebhook(): void

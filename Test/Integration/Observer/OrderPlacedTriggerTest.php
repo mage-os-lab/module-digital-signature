@@ -35,7 +35,7 @@ class OrderPlacedTriggerTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/general/enabled 1
      * @magentoConfigFixture current_store digital_signature/general/default_trigger order_placed
      * @magentoConfigFixture current_store digital_signature/general/provider dummy
@@ -63,7 +63,7 @@ class OrderPlacedTriggerTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/general/enabled 1
      * @magentoConfigFixture current_store digital_signature/general/default_trigger order_placed
      * @magentoConfigFixture current_store digital_signature/general/provider dummy
@@ -89,7 +89,7 @@ class OrderPlacedTriggerTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/general/enabled 1
      * @magentoConfigFixture current_store digital_signature/general/default_trigger order_placed
      * @magentoConfigFixture current_store digital_signature/general/provider dummy
@@ -115,7 +115,7 @@ class OrderPlacedTriggerTest extends TestCase
 
     /**
      * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
-     * @magentoDataFixture Magento/Sales/_files/order.php
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/order.php
      * @magentoConfigFixture current_store digital_signature/general/enabled 0
      * @magentoConfigFixture current_store digital_signature/general/default_trigger order_placed
      * @magentoConfigFixture current_store digital_signature/general/provider dummy

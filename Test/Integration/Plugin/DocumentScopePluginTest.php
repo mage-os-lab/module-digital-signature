@@ -49,6 +49,7 @@ class DocumentScopePluginTest extends TestCase
 
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetByIdReturnsTheDocumentWhenItsStoreIsAllowed(): void
@@ -66,6 +67,7 @@ class DocumentScopePluginTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetByIdMasksAnOutOfScopeDocumentAsNotFound(): void
@@ -84,6 +86,7 @@ class DocumentScopePluginTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetByIdFailsClosedForADisabledConsumerEvenWithAMatchingStore(): void
@@ -101,6 +104,7 @@ class DocumentScopePluginTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetByIdFailsClosedForAnIntegrationWithNoConsumerMapping(): void
@@ -117,6 +121,7 @@ class DocumentScopePluginTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetByIdIsUnrestrictedForANonIntegrationCaller(): void
@@ -133,6 +138,7 @@ class DocumentScopePluginTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetListOnlyReturnsDocumentsFromTheMappedStores(): void
@@ -151,6 +157,7 @@ class DocumentScopePluginTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetListReturnsNothingForADisabledConsumerEvenWithRealDocumentsInScope(): void
@@ -166,6 +173,7 @@ class DocumentScopePluginTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Sales/_files/order.php
      */
     public function testGetListIsUnrestrictedForANonIntegrationCaller(): void

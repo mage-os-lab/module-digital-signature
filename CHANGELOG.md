@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.4] - 2026-12-18
+### Fixed
+- `EnsuresCacheTagsDirectory`'s `setUp()` hook (v0.7.3) still ran too late: `@magentoDataFixture`
+  is applied by a PHPUnit listener before `setUp()`/`setUpBeforeClass()` ever runs, so a
+  fixture-driven save (e.g. `Magento/Sales/_files/order.php`) still hit the missing
+  `var/cache/mage-tags` directory first - on `2.4.7-p10` as the same cascade as before, and
+  newly on `2.4.8-p5` (always fail-fast-cancelled before, so never actually run until now) as a
+  foreign key violation when the order fixture's own save silently failed. Moved the directory
+  creation into its own data fixture, listed first in every affected test's
+  `@magentoDataFixture` annotations.
+- CI's `phpstan` job failed with ~470 errors because `bin/publish.sh` copies `tests/stubs/`
+  into the published repository root and `phpstan.neon` only excluded `vendor/*`, causing
+  PHPStan to analyse `tests/stubs/MagentoStubs.php` and shadow real `Magento\*` classes from
+  `vendor/`. Excluded `tests/*` in `phpstan.neon` and added the new
+  `Test/Integration/_files/ensure_cache_tags_directory.php` fixture to `phpstan-baseline.neon`.
+
 ## [0.7.3] - 2026-12-18
 ### Fixed
 - `composer-audit` still failed after v0.7.2's PHP bump: Composer's `audit` command fails by

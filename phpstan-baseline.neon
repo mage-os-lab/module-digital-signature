@@ -1267,6 +1267,12 @@ parameters:
 			path: Test/Integration/Plugin/DocumentScopePluginTest.php
 
 		-
+			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Test/Integration/_files/ensure_cache_tags_directory.php
+
+		-
 			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Controller\\Adminhtml\\DossierExport\\DossierExportControllersTest\:\:controllers\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1

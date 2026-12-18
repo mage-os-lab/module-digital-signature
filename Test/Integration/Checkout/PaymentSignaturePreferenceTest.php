@@ -68,6 +68,7 @@ class PaymentSignaturePreferenceTest extends TestCase
 
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Customer/_files/customer.php
      * @magentoConfigFixture current_store carriers/flatrate/active 1
      */
@@ -99,6 +100,7 @@ class PaymentSignaturePreferenceTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoDataFixture Magento/Customer/_files/customer.php
      * @magentoConfigFixture current_store carriers/flatrate/active 1
      */
@@ -126,6 +128,7 @@ class PaymentSignaturePreferenceTest extends TestCase
     }
 
     /**
+     * @magentoDataFixture MageOS_DigitalSignature::Test/Integration/_files/ensure_cache_tags_directory.php
      * @magentoConfigFixture current_store payment/checkmo/active 1
      * @magentoConfigFixture current_store carriers/flatrate/active 1
      */

@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.3] - 2026-12-18
+### Fixed
+- `composer-audit` still failed after v0.7.2's PHP bump: Composer's `audit` command fails by
+  default on abandoned packages too, not just real advisories, and this module has 2
+  unrelated ones. Added `--abandoned=report` so only real security advisories fail the job.
+- The PHPStan baseline regenerated for v0.7.2 was built against a real Magento install, but
+  CI's `phpstan` job never installs Magento - it runs `composer install` inside the module's
+  own directory, with `bitexpert/phpstan-magento`'s static stubs standing in for Magento's
+  classes, and those stubs disagree with the real framework on some signatures. Regenerated
+  the baseline against that same standalone setup instead.
+- `EnsuresCacheTagsDirectory` (added in v0.7.2) created `var/cache/mage-tags` once per test
+  class in `setUpBeforeClass()`, but `magento/project-community-edition:2.4.7-p10`'s CI
+  sandbox resets `var/` between test *methods*, undoing it before the second method of any
+  class ran. Moved the creation to `setUp()`, which runs before every method.
+
 ## [0.7.2] - 2026-12-18
 ### Fixed
 - `composer-audit` ran on the module's floor PHP (8.1), where Composer's advisory-blocking

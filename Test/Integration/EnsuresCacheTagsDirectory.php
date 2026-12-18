@@ -15,12 +15,17 @@ use Magento\TestFramework\Helper\Bootstrap;
  * or category - throws a stream of "fopen(.../var/cache/mage-tags/...): Failed to open
  * stream" warnings, which PHPUnit promotes to errors. Not specific to this module: any
  * integration test that saves one of those entities in that sandbox hits it.
+ *
+ * Done in setUp(), not setUpBeforeClass(): that sandbox resets var/ from a pristine
+ * snapshot between test methods (the usual @magentoDbIsolation counterpart for
+ * filesystem state), which would otherwise undo a class-level creation before the
+ * second test method ever ran.
  */
 trait EnsuresCacheTagsDirectory
 {
-    public static function setUpBeforeClass(): void
+    protected function setUp(): void
     {
-        parent::setUpBeforeClass();
+        parent::setUp();
 
         Bootstrap::getObjectManager()
             ->get(Filesystem::class)

@@ -241,12 +241,6 @@ parameters:
 			path: Controller/Adminhtml/Template/Index.php
 
 		-
-			message: '#^Call to an undefined method Magento\\Store\\Api\\Data\\StoreInterface\:\:getBaseUrl\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: Controller/Adminhtml/Template/InjectTag.php
-
-		-
 			message: '#^Method MageOS\\DigitalSignature\\Model\\Pdf\\SignatureTagInjector\:\:injectAt\(\) invoked with 7 parameters, 6 required\.$#'
 			identifier: arguments.count
 			count: 1
@@ -475,12 +469,6 @@ parameters:
 			path: Model/Notification/AuditTrailComplianceMessage.php
 
 		-
-			message: '#^Call to an undefined method Magento\\Store\\Api\\Data\\StoreInterface\:\:getBaseUrl\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: Model/Notification/Notifier.php
-
-		-
 			message: '#^Parameter \#1 \$string of function strlen expects string, string\|false given\.$#'
 			identifier: argument.type
 			count: 1
@@ -551,12 +539,6 @@ parameters:
 			identifier: booleanNot.alwaysFalse
 			count: 1
 			path: Model/Pdf/Xref/StartxrefLocator.php
-
-		-
-			message: '#^Call to an undefined method Magento\\Store\\Api\\Data\\StoreInterface\:\:getBaseUrl\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: Model/PdfUploader.php
 
 		-
 			message: '#^Method MageOS\\DigitalSignature\\Model\\PdfUploader\:\:__construct\(\) has parameter \$allowedExtensions with no value type specified in iterable type array\.$#'
@@ -697,12 +679,6 @@ parameters:
 			path: Model/Provider/Docusign.php
 
 		-
-			message: '#^Call to an undefined method Magento\\Store\\Api\\Data\\StoreInterface\:\:getBaseUrl\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: Model/Provider/Docusign.php
-
-		-
 			message: '#^Parameter \#1 \$storeId of method MageOS\\DigitalSignature\\Model\\Provider\\Docusign\:\:getStoreBaseUrl\(\) expects int, int\|null given\.$#'
 			identifier: argument.type
 			count: 1
@@ -833,12 +809,6 @@ parameters:
 			identifier: function.alreadyNarrowedType
 			count: 1
 			path: Model/Provider/ProviderConfig.php
-
-		-
-			message: '#^Call to an undefined method Magento\\Store\\Api\\Data\\StoreInterface\:\:getBaseUrl\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: Model/Provider/WsSign.php
 
 		-
 			message: '#^Parameter \#2 \$rawResponse of class MageOS\\DigitalSignature\\Model\\Provider\\Result\\StartResult constructor expects string\|null, bool\|string given\.$#'
@@ -1099,12 +1069,6 @@ parameters:
 			path: Model/Service/PaymentSignaturePreferenceApplier.php
 
 		-
-			message: '#^Call to method getDigitalsignatureRequested\(\) on an unknown class Magento\\Quote\\Api\\Data\\PaymentExtensionInterface\.$#'
-			identifier: class.notFound
-			count: 2
-			path: Model/Service/PaymentSignaturePreferenceApplier.php
-
-		-
 			message: '#^Method MageOS\\DigitalSignature\\Model\\Service\\SignatureCartContext\:\:analyze\(\) should return array\{hasOptional\: bool, hasRequired\: bool\} but returns array\.$#'
 			identifier: return.type
 			count: 1
@@ -1121,12 +1085,6 @@ parameters:
 			identifier: method.notFound
 			count: 1
 			path: Model/Service/TriggerHandler.php
-
-		-
-			message: '#^Call to an undefined method Magento\\Store\\Api\\Data\\StoreInterface\:\:getBaseUrl\(\)\.$#'
-			identifier: method.notFound
-			count: 1
-			path: Model/Template/DataProvider.php
 
 		-
 			message: '#^Method MageOS\\DigitalSignature\\Model\\Template\\DataProvider\:\:__construct\(\) has parameter \$data with no value type specified in iterable type array\.$#'
@@ -1263,7 +1221,7 @@ parameters:
 		-
 			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
 			identifier: class.notFound
-			count: 9
+			count: 10
 			path: Test/Integration/Checkout/PaymentSignaturePreferenceTest.php
 
 		-
@@ -1281,13 +1239,13 @@ parameters:
 		-
 			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
 			identifier: class.notFound
-			count: 6
+			count: 7
 			path: Test/Integration/Observer/DispatchWebhookTest.php
 
 		-
 			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
 			identifier: class.notFound
-			count: 1
+			count: 2
 			path: Test/Integration/Observer/InvoiceCreatedTriggerTest.php
 
 		-
@@ -1299,13 +1257,13 @@ parameters:
 		-
 			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
 			identifier: class.notFound
-			count: 8
+			count: 9
 			path: Test/Integration/Observer/OrderPlacedTriggerTest.php
 
 		-
 			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
 			identifier: class.notFound
-			count: 10
+			count: 11
 			path: Test/Integration/Plugin/DocumentScopePluginTest.php
 
 		-
@@ -1423,12 +1381,6 @@ parameters:
 			path: Test/Unit/Cron/RetentionCleanupTest.php
 
 		-
-			message: '#^Offset 0 might not exist on array\<SimpleXMLElement\>\|null\.$#'
-			identifier: offsetAccess.notFound
-			count: 1
-			path: Test/Unit/Layout/CartSignatureLayoutTest.php
-
-		-
 			message: '#^Method MageOS\\DigitalSignature\\Test\\Unit\\Model\\Document\\Export\\ConvertToXlsxTest\:\:rowOf\(\) return type has no value type specified in iterable type array\.$#'
 			identifier: missingType.iterableValue
 			count: 1
@@ -1535,12 +1487,6 @@ parameters:
 			identifier: argument.type
 			count: 1
 			path: Test/Unit/Model/MergeField/PoolTest.php
-
-		-
-			message: '#^Argument of an invalid type array\<SimpleXMLElement\>\|null supplied for foreach, only iterables are supported\.$#'
-			identifier: foreach.nonIterable
-			count: 1
-			path: Test/Unit/Model/Notification/SystemMessageRegistrationTest.php
 
 		-
 			message: '#^Cannot call method xpath\(\) on SimpleXMLElement\|false\.$#'

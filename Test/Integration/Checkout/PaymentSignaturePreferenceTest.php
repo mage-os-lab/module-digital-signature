@@ -23,6 +23,7 @@ use Magento\Sales\Model\Order;
 use Magento\TestFramework\Helper\Bootstrap;
 use MageOS\DigitalSignature\Observer\CopySignaturePreferenceToOrder;
 use MageOS\DigitalSignature\Plugin\Checkout\PaymentInformationManagementPlugin;
+use MageOS\DigitalSignature\Test\Integration\EnsuresCacheTagsDirectory;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -63,6 +64,9 @@ use PHPUnit\Framework\TestCase;
  */
 class PaymentSignaturePreferenceTest extends TestCase
 {
+    use EnsuresCacheTagsDirectory;
+
+
     /**
      * @magentoDataFixture Magento/Customer/_files/customer.php
      * @magentoConfigFixture current_store carriers/flatrate/active 1
@@ -127,6 +131,17 @@ class PaymentSignaturePreferenceTest extends TestCase
      */
     public function testGuestOptInIsCarriedToTheOrderThroughTheMaskedCartId(): void
     {
+        // Magento_OfflinePayments (checkmo) is not installed in every supported CI
+        // target (e.g. mage-os/project-minimal-edition): without it, the payment model
+        // Magento resolves is Magento\Payment\Model\Method\Substitution, whose
+        // isAvailable() always returns false, and savePaymentInformationAndPlaceOrder()
+        // throws "The requested Payment Method is not available." before our plugin's
+        // wiring is even reached. That is an environment gap, not something this test
+        // can exercise meaningfully.
+        if (!class_exists(\Magento\OfflinePayments\Model\Checkmo::class)) {
+            self::markTestSkipped('Magento_OfflinePayments is not installed in this environment.');
+        }
+
         $objectManager = Bootstrap::getObjectManager();
         $maskedId = $this->createGuestQuoteAndGetMaskedId();
 

@@ -14,6 +14,7 @@ use MageOS\DigitalSignature\Api\Data\DocumentInterface;
 use MageOS\DigitalSignature\Api\DocumentRepositoryInterface;
 use MageOS\DigitalSignature\Model\Service\ApiConsumerScope;
 use MageOS\DigitalSignature\Plugin\Webapi\DocumentScopePlugin;
+use MageOS\DigitalSignature\Test\Integration\EnsuresCacheTagsDirectory;
 use PHPUnit\Framework\MockObject\Stub;
 use PHPUnit\Framework\TestCase;
 
@@ -44,6 +45,9 @@ use PHPUnit\Framework\TestCase;
  */
 class DocumentScopePluginTest extends TestCase
 {
+    use EnsuresCacheTagsDirectory;
+
+
     /**
      * @magentoDataFixture Magento/Sales/_files/order.php
      */

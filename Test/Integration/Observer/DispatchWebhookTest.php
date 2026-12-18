@@ -11,6 +11,7 @@ use MageOS\DigitalSignature\Api\Data\WebhookSubscriptionInterface;
 use MageOS\DigitalSignature\Api\DocumentRepositoryInterface;
 use MageOS\DigitalSignature\Api\WebhookSubscriptionRepositoryInterface;
 use MageOS\DigitalSignature\Model\ResourceModel\WebhookDelivery as WebhookDeliveryResource;
+use MageOS\DigitalSignature\Test\Integration\EnsuresCacheTagsDirectory;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -34,6 +35,9 @@ use PHPUnit\Framework\TestCase;
  */
 class DispatchWebhookTest extends TestCase
 {
+    use EnsuresCacheTagsDirectory;
+
+
     /**
      * @magentoDataFixture Magento/Sales/_files/order.php
      * @magentoConfigFixture current_store digital_signature/webhooks/enabled 1

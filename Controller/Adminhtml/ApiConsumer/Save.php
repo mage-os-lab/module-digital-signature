@@ -78,7 +78,7 @@ class Save extends Action implements HttpPostActionInterface
         } catch (LocalizedException $e) {
             $this->messageManager->addErrorMessage($e->getMessage());
         } catch (\Exception $e) {
-            $this->messageManager->addExceptionMessage($e, __('Error while saving the integration.'));
+            $this->messageManager->addExceptionMessage($e, (string)__('Error while saving the integration.'));
         }
 
         $this->dataPersistor->set(self::PERSIST_KEY, $data);

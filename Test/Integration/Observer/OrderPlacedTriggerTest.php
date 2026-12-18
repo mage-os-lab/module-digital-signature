@@ -13,6 +13,7 @@ use Magento\Quote\Model\Quote;
 use Magento\Sales\Api\Data\OrderInterfaceFactory;
 use Magento\Sales\Api\OrderRepositoryInterface;
 use Magento\TestFramework\Helper\Bootstrap;
+use MageOS\DigitalSignature\Test\Integration\EnsuresCacheTagsDirectory;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -29,6 +30,9 @@ use PHPUnit\Framework\TestCase;
  */
 class OrderPlacedTriggerTest extends TestCase
 {
+    use EnsuresCacheTagsDirectory;
+
+
     /**
      * @magentoDataFixture Magento/Sales/_files/order.php
      * @magentoConfigFixture current_store digital_signature/general/enabled 1

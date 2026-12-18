@@ -4,6 +4,27 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.2] - 2026-12-18
+### Fixed
+- `composer-audit` ran on the module's floor PHP (8.1), where Composer's advisory-blocking
+  policy made every version of `magento/framework` in the module's declared range
+  unresolvable (each is blocked by a transitive CVE, or requires PHP 8.2+/8.3+); the job only
+  audits the dependency graph, so it now runs on the module's ceiling (8.5) instead.
+- The PHPStan baseline was generated against a stub-only scratchpad install and didn't match
+  CI's real Magento install, causing most of its entries to come back unmatched there, plus
+  new real findings; regenerated it against a real install and fixed the 3 genuine bugs it
+  surfaced (`addExceptionMessage()`'s second parameter is `string|null`, not `Phrase`, in 3
+  admin Save controllers).
+- `PaymentSignaturePreferenceTest`'s guest-checkout test now skips when
+  `Magento_OfflinePayments` isn't installed (e.g. `mage-os/project-minimal-edition`): without
+  it, Magento substitutes the `checkmo` payment method with `Substitution`, whose
+  `isAvailable()` always returns `false`, failing before this module's own wiring is reached.
+- Every `Test/Integration` class that saves a product, order or category now ensures
+  `var/cache/mage-tags` exists first: `colinmollenhour/cache-backend-file` expects that
+  directory to already exist and never creates it, and some integration test sandboxes (seen
+  on `magento/project-community-edition:2.4.7-p10` in CI) don't pre-create it either, causing
+  144 cache-tag write errors across the whole suite.
+
 ## [0.7.1] - 2026-12-17
 ### Fixed
 - `composer.json`'s `support.security` was a bare email address; Composer's schema requires a

@@ -103,7 +103,7 @@ class Save extends Action implements HttpPostActionInterface
         } catch (LocalizedException $e) {
             $this->messageManager->addErrorMessage($e->getMessage());
         } catch (\Exception $e) {
-            $this->messageManager->addExceptionMessage($e, __('Error while saving the template.'));
+            $this->messageManager->addExceptionMessage($e, (string)__('Error while saving the template.'));
         }
 
         $this->dataPersistor->set('digitalsignature_template', $data);

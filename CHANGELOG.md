@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.10] - 2026-12-21
+### Fixed
+- `src-hyva/composer.json`: `composer install`/`require` of the Hyva satellite failed on every
+  CI run with "could not be found in any version" for both of its declared dependencies. See
+  `src-hyva/CHANGELOG.md` for details.
+
 ## [0.7.9] - 2026-12-21
 ### Fixed
 - The v0.7.8 release's PHPStan job still failed: the baseline entry for

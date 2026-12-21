@@ -8,6 +8,7 @@ use Magento\Framework\App\Action\HttpPostActionInterface;
 use Magento\Framework\Controller\Result\JsonFactory;
 use Magento\Framework\Controller\ResultInterface;
 use Magento\Quote\Api\CartRepositoryInterface;
+use Magento\Quote\Model\ResourceModel\Quote as QuoteResource;
 use Psr\Log\LoggerInterface;
 
 /**
@@ -22,7 +23,8 @@ class SetRequested implements HttpPostActionInterface
         private readonly CartRepositoryInterface $quoteRepository,
         private readonly JsonFactory $resultJsonFactory,
         private readonly \Magento\Framework\App\RequestInterface $request,
-        private readonly LoggerInterface $logger
+        private readonly LoggerInterface $logger,
+        private readonly QuoteResource $quoteResource
     ) {
     }
 
@@ -68,11 +70,10 @@ class SetRequested implements HttpPostActionInterface
      */
     private function forcePersistRequestedFlag(\Magento\Quote\Model\Quote $quote, int $value): void
     {
-        $resource = $quote->getResource();
-        $resource->getConnection()->update(
-            $resource->getMainTable(),
+        $this->quoteResource->getConnection()->update(
+            $this->quoteResource->getMainTable(),
             ['digitalsignature_requested' => $value],
-            [$resource->getIdFieldName() . ' = ?' => $quote->getId()]
+            [$this->quoteResource->getIdFieldName() . ' = ?' => $quote->getId()]
         );
     }
 }

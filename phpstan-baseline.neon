@@ -277,6 +277,12 @@ parameters:
 			path: Controller/Adminhtml/WebhookSubscription/Index.php
 
 		-
+			message: '#^Cannot call method update\(\) on Magento\\Framework\\DB\\Adapter\\AdapterInterface\|false\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: Controller/Cart/SetRequested.php
+
+		-
 			message: '#^Parameter \#1 \$title of method Magento\\AdminNotification\\Model\\Inbox\:\:addNotice\(\) expects string, Magento\\Framework\\Phrase given\.$#'
 			identifier: argument.type
 			count: 1
@@ -1235,6 +1241,18 @@ parameters:
 			identifier: bitExpertMagento.abstractModelUseServiceContract
 			count: 1
 			path: Test/Integration/Checkout/PaymentSignaturePreferenceTest.php
+
+		-
+			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
+			identifier: class.notFound
+			count: 2
+			path: Test/Integration/Checkout/SetRequestedControllerTest.php
+
+		-
+			message: '#^Call to an undefined method Magento\\Quote\\Api\\Data\\CartInterface\:\:getData\(\)\.$#'
+			identifier: method.notFound
+			count: 3
+			path: Test/Integration/Checkout/SetRequestedControllerTest.php
 
 		-
 			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'

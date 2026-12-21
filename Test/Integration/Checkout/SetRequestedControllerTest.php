@@ -4,7 +4,7 @@ declare(strict_types=1);
 namespace MageOS\DigitalSignature\Test\Integration\Checkout;
 
 use Magento\Checkout\Model\Session as CheckoutSession;
-use Magento\Framework\App\RequestInterface;
+use Magento\Framework\App\Request\Http as HttpRequest;
 use Magento\Framework\Controller\Result\JsonFactory;
 use Magento\Quote\Api\CartRepositoryInterface;
 use Magento\Quote\Model\Quote;
@@ -116,63 +116,17 @@ class SetRequestedControllerTest extends TestCase
         string $paramName,
         string $paramValue
     ): SetRequested {
-        $request = new class ($paramName, $paramValue) implements RequestInterface {
-            public function __construct(private string $name, private string $value)
-            {
-            }
-
-            public function getParam($key, $defaultValue = null)
-            {
-                return $key === $this->name ? $this->value : $defaultValue;
-            }
-
-            public function setParams(array $params)
-            {
-                return $this;
-            }
-
-            public function getParams()
-            {
-                return [$this->name => $this->value];
-            }
-
-            public function getCookie($name, $default)
-            {
-                return $default;
-            }
-
-            public function isSecure()
-            {
-                return false;
-            }
-
-            public function getModuleName()
-            {
-                return '';
-            }
-
-            public function setModuleName($name)
-            {
-                return $this;
-            }
-
-            public function getActionName()
-            {
-                return '';
-            }
-
-            public function setActionName($name)
-            {
-                return $this;
-            }
-        };
+        /** @var HttpRequest $request */
+        $request = $objectManager->create(HttpRequest::class);
+        $request->setParams([$paramName => $paramValue]);
 
         return new SetRequested(
             $objectManager->get(CheckoutSession::class),
             $objectManager->create(CartRepositoryInterface::class),
             $objectManager->get(JsonFactory::class),
             $request,
-            $objectManager->get(LoggerInterface::class)
+            $objectManager->get(LoggerInterface::class),
+            $objectManager->get(\Magento\Quote\Model\ResourceModel\Quote::class)
         );
     }
 }

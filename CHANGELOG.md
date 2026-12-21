@@ -4,6 +4,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.8] - 2026-12-21
+### Fixed
+- The v0.7.7 release commit's PHPStan job was failing on both the Core and Hyva repos: the
+  `SetRequestedControllerTest` fixture's hand-rolled anonymous `RequestInterface` implementation
+  didn't satisfy the Request contract `bitexpert/phpstan-magento` expects, and
+  `Controller/Cart/SetRequested` called the deprecated `Quote::getResource()`. Replaced the
+  fixture's request with the production `Magento\Framework\App\Request\Http` class, and injected
+  `Magento\Quote\Model\ResourceModel\Quote` directly into the controller instead of calling
+  `getResource()`. Added the resulting, now-legitimate PHPStan baseline entries.
+- `.github/publish/dependabot-hyva.yml` dropped the `composer` ecosystem: both of the Hyva
+  module's dependencies are unresolvable by Dependabot without extra config it cannot have
+  (`mage-os/module-digital-signature` is VCS-only, `hyva-themes/magento2-theme-module` lives on
+  Hyva's own paid private Composer repository), so every run failed with
+  "could not be found in any version".
+
 ## [0.7.7] - 2026-12-21
 ### Changed
 - `README.md`, `docs/getting-started.md` and `docs/troubleshooting.md` now point to the published

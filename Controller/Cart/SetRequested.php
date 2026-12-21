@@ -37,8 +37,10 @@ class SetRequested implements HttpPostActionInterface
             if (!$quote->getId()) {
                 return $result->setData(['success' => false, 'message' => __('Cart not available.')]);
             }
-            $quote->setData('digitalsignature_requested', $requested ? 1 : 0);
+            $value = $requested ? 1 : 0;
+            $quote->setData('digitalsignature_requested', $value);
             $this->quoteRepository->save($quote);
+            $this->forcePersistRequestedFlag($quote, $value);
 
             return $result->setData(['success' => true, 'requested' => $requested]);
         } catch (\Exception $e) {
@@ -46,5 +48,31 @@ class SetRequested implements HttpPostActionInterface
 
             return $result->setData(['success' => false, 'message' => __('Unable to save your choice.')]);
         }
+    }
+
+    /**
+     * Workaround for a Magento/Mage-OS core defect: Magento\Quote\Model\ResourceModel\Quote
+     * extends VersionControl\AbstractDb, whose change-detection
+     * (VersionControl\Snapshot::isModified()) compares old and new column values with a
+     * loose "!=" instead of a type-aware check. In PHP, `0 != null` is false, so a
+     * NULL -> 0 transition on this nullable column is never recognised as a change; if
+     * it is the only field touched in a given save (exactly this controller's case),
+     * Magento silently skips the whole UPDATE. Writing the column directly, independent
+     * of that broken change-detection, guarantees persistence regardless of the
+     * quote's prior value. See docs/internal/report-versioncontrol-snapshot-null-zero.md
+     * for the full root-cause analysis and a minimal, module-independent reproduction.
+     *
+     * @param \Magento\Quote\Model\Quote $quote
+     * @param int $value
+     * @return void
+     */
+    private function forcePersistRequestedFlag(\Magento\Quote\Model\Quote $quote, int $value): void
+    {
+        $resource = $quote->getResource();
+        $resource->getConnection()->update(
+            $resource->getMainTable(),
+            ['digitalsignature_requested' => $value],
+            [$resource->getIdFieldName() . ' = ?' => $quote->getId()]
+        );
     }
 }

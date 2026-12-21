@@ -14,9 +14,10 @@ customizable PDF template and hands it off to an external digital signature prov
 expiry. Customers can opt in to the signature from the cart, minicart and checkout; admins
 manage templates, documents and providers from a dedicated backend panel.
 
-The module works with the **Luma** theme. A satellite module for **Hyvä** (Tailwind/Alpine)
-stores is planned but not published yet: it will only replace the frontend templates and reuse
-the same backend.
+The module works with the **Luma** theme out of the box. For **Hyvä** (Tailwind/Alpine) stores,
+the satellite module
+[`mage-os/module-digital-signature-hyva`](https://github.com/mage-os-lab/module-digital-signature-hyva)
+replaces only the frontend templates and reuses the same backend.
 
 ## Development process
 
@@ -88,8 +89,9 @@ remains with the human maintainer.
     bin/magento setup:upgrade
     ```
 
-**Hyvä stores**: the frontend satellite `mage-os/module-digital-signature-hyva` is not published
-yet, so the storefront templates are currently available for Luma only.
+**Hyvä stores**: install the frontend satellite as well, see its
+[README](https://github.com/mage-os-lab/module-digital-signature-hyva#readme) for the exact
+composer commands.
 
 ## Compatibility
 

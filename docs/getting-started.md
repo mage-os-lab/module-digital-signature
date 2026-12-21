@@ -26,8 +26,17 @@ bin/magento setup:di:compile          # production mode only
 bin/magento setup:static-content:deploy  # production mode only
 ```
 
-Hyvä stores also need the frontend satellite module `mage-os/module-digital-signature-hyva`,
-which is not published yet (it only replaces the storefront templates; the backend is shared).
+Hyvä stores also need the frontend satellite module
+[`mage-os/module-digital-signature-hyva`](https://github.com/mage-os-lab/module-digital-signature-hyva)
+(it only replaces the storefront templates; the backend is shared):
+
+```bash
+composer config repositories.mage-os-digital-signature-hyva vcs https://github.com/mage-os-lab/module-digital-signature-hyva
+composer require mage-os/module-digital-signature-hyva
+bin/magento module:enable MageOS_DigitalSignatureHyva
+bin/magento setup:upgrade
+bin/magento hyva:config:generate
+```
 
 ## 2. Run the consumers
 

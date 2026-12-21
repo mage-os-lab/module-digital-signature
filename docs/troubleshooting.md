@@ -102,8 +102,9 @@ The checkbox block is added to the `cart.summary` layout container (`checkout_ca
 A custom theme that removes or renames that container hides the checkbox, without errors.
 Required templates are still enforced server-side, but the customer cannot opt in to optional
 ones. Make sure your theme keeps `cart.summary`, or move the block into the container your
-theme uses. On Hyvä, the module needs
-`mage-os/module-digital-signature-hyva`, which is not published yet.
+theme uses. On Hyvä, install the frontend satellite
+[`mage-os/module-digital-signature-hyva`](https://github.com/mage-os-lab/module-digital-signature-hyva),
+which registers the checkbox in the correct Hyvä containers (cart page and cart drawer).
 
 ## Webhooks are not received
 

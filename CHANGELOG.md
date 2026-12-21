@@ -4,6 +4,28 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.7] - 2026-12-21
+### Changed
+- `README.md`, `docs/getting-started.md` and `docs/troubleshooting.md` now point to the published
+  `mage-os/module-digital-signature-hyva` satellite module (install commands, links) instead of
+  describing it as "not published yet".
+- `bin/publish.sh` now copies the GitHub CI scaffolding (issue templates, `check-extension`
+  workflow, `check-extension.json`) to the Hyva repo too, not just Core. Added
+  `.github/publish/dependabot-hyva.yml`, a `require-dev`-free `dependabot.yml` for the Hyva repo
+  (Core's version ignores `phpunit`/`phpspreadsheet` major bumps that don't apply there).
+
+### Fixed
+- `Controller/Cart/SetRequested` now force-writes `quote.digitalsignature_requested` directly
+  through the resource connection after `CartRepositoryInterface::save()`, working around a
+  Magento/Mage-OS core defect: `VersionControl\Snapshot::isModified()` (used by `Quote`'s resource
+  model) compares column values with a loose `!=`, under which `0 != null` is `false` in PHP, so a
+  `NULL -> 0` transition on this nullable column was never recognised as a change and the whole
+  `UPDATE` was silently skipped whenever it was the only field touched in that save - exactly this
+  controller's case when a user deselects the signature checkbox on an already-settled cart. See
+  `docs/internal/report-versioncontrol-snapshot-null-zero.md` for the full root-cause analysis and
+  a minimal, module-independent reproduction. Covered by a new integration test,
+  `Test/Integration/Checkout/SetRequestedControllerTest`.
+
 ## [0.7.6] - 2026-12-18
 ### Changed
 - Updated `actions/checkout` from `4.4.0` to `7.0.1` in `.github/workflows/check-extension.yaml`.

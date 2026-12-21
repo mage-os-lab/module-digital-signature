@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## [0.7.9] - 2026-12-21
+### Fixed
+- The v0.7.8 release's PHPStan job still failed: the baseline entry for
+  `SetRequestedControllerTest.php`'s `Bootstrap::getObjectManager()` call undercounted by one,
+  missing the call made by the shared `EnsuresCacheTagsDirectory::setUp()` trait. Corrected from
+  2 to 3.
+
 ## [0.7.8] - 2026-12-21
 ### Fixed
 - The v0.7.7 release commit's PHPStan job was failing on both the Core and Hyva repos: the

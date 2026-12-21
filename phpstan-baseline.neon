@@ -1245,7 +1245,7 @@ parameters:
 		-
 			message: '#^Call to static method getObjectManager\(\) on an unknown class Magento\\TestFramework\\Helper\\Bootstrap\.$#'
 			identifier: class.notFound
-			count: 2
+			count: 3
 			path: Test/Integration/Checkout/SetRequestedControllerTest.php
 
 		-

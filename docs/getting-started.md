@@ -32,7 +32,7 @@ Hyvä stores also need the frontend satellite module
 
 ```bash
 composer config repositories.mage-os-digital-signature-hyva vcs https://github.com/mage-os-lab/module-digital-signature-hyva
-composer require mage-os/module-digital-signature-hyva
+composer require mage-os/module-digital-signature-hyva:^0.7
 bin/magento module:enable MageOS_DigitalSignatureHyva
 bin/magento setup:upgrade
 bin/magento hyva:config:generate
